@@ -1,0 +1,27 @@
+running egg_info
+writing ../../build/client_server/client_server.egg-info/PKG-INFO
+writing dependency_links to ../../build/client_server/client_server.egg-info/dependency_links.txt
+writing entry points to ../../build/client_server/client_server.egg-info/entry_points.txt
+writing requirements to ../../build/client_server/client_server.egg-info/requires.txt
+writing top-level names to ../../build/client_server/client_server.egg-info/top_level.txt
+reading manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'
+writing manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'
+running build
+running build_py
+copying client_server/client.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server
+copying client_server/server.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server
+running install
+running install_lib
+copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/client.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server
+copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/server.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server
+byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/client.py to client.cpython-312.pyc
+byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/server.py to server.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/client_server/client_server.egg-info to /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info
+running install_scripts
+Installing clientNode script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+Installing helloNode script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+Installing serverNode script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+writing list of installed files to '/workspaces/AI For Robotics/build/client_server/install.log'

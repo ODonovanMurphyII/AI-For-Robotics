@@ -1,0 +1,123 @@
+[0.000000] (-) TimerEvent: {}
+[0.000932] (client_server) JobQueued: {'identifier': 'client_server', 'dependencies': OrderedDict()}
+[0.001359] (client_server) JobStarted: {'identifier': 'client_server'}
+[0.097278] (-) TimerEvent: {}
+[0.197953] (-) TimerEvent: {}
+[0.300849] (-) TimerEvent: {}
+[0.403944] (-) TimerEvent: {}
+[0.506087] (-) TimerEvent: {}
+[0.608971] (-) TimerEvent: {}
+[0.710178] (-) TimerEvent: {}
+[0.811678] (-) TimerEvent: {}
+[0.913837] (-) TimerEvent: {}
+[1.015375] (-) TimerEvent: {}
+[1.116352] (-) TimerEvent: {}
+[1.219306] (-) TimerEvent: {}
+[1.320342] (-) TimerEvent: {}
+[1.421654] (-) TimerEvent: {}
+[1.526867] (-) TimerEvent: {}
+[1.628498] (-) TimerEvent: {}
+[1.737992] (-) TimerEvent: {}
+[1.849227] (-) TimerEvent: {}
+[1.952725] (-) TimerEvent: {}
+[2.063799] (-) TimerEvent: {}
+[2.173278] (-) TimerEvent: {}
+[2.284340] (-) TimerEvent: {}
+[2.386154] (-) TimerEvent: {}
+[2.489846] (-) TimerEvent: {}
+[2.592427] (-) TimerEvent: {}
+[2.695056] (-) TimerEvent: {}
+[2.796387] (-) TimerEvent: {}
+[2.899108] (-) TimerEvent: {}
+[3.008635] (-) TimerEvent: {}
+[3.111131] (-) TimerEvent: {}
+[3.212593] (-) TimerEvent: {}
+[3.313756] (-) TimerEvent: {}
+[3.416781] (-) TimerEvent: {}
+[3.519798] (-) TimerEvent: {}
+[3.622185] (-) TimerEvent: {}
+[3.723290] (-) TimerEvent: {}
+[3.827114] (-) TimerEvent: {}
+[3.930534] (-) TimerEvent: {}
+[4.021748] (client_server) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/client_server', 'build', '--build-base', '/workspaces/AI For Robotics/build/client_server/build', 'install', '--record', '/workspaces/AI For Robotics/build/client_server/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspaces/AI For Robotics/src/client_server', 'env': {'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '35ea01c11c86', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/f220831ea2d946c0dcb0f3eaa480eb435a2c1260/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/kilted/opt/zenoh_cpp_vendor/lib:/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/f220831ea2d946c0dcb0f3eaa480eb435a2c1260/bin/helpers/browser.sh', 'HOME': '/root', 'OLDPWD': '/workspaces/AI For Robotics/src', 'TERM_PROGRAM_VERSION': '1.104.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-34bd3724-7afc-4086-84d7-185d46d96dfb.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/f220831ea2d946c0dcb0f3eaa480eb435a2c1260/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/f220831ea2d946c0dcb0f3eaa480eb435a2c1260/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'WAYLAND_DISPLAY': 'vscode-wayland-7b7a5673-73fe-452e-94ff-da9c9b3a4bd8.sock', 'COLCON_PREFIX_PATH': '/workspaces/AI For Robotics/install', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-8ef353c7-4712-4ca4-bbfc-45ec8fd636c0.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/vscode/vscode-server/bin/linux-x64/f220831ea2d946c0dcb0f3eaa480eb435a2c1260/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/tmp/user/0', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/.X11-unix/X7","/root/.gnupg/S.gpg-agent"]', 'DISPLAY': ':7', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-41abbef5de18569e.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/b1654eb07201981a014bd7b15584da9a/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/user/0/vscode-git-138cbd0364.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'REMOTE_CONTAINERS_DISPLAY_SOCK': '/tmp/.X11-unix/X7', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/AI For Robotics/build/client_server', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor'}, 'shell': False}
+[4.048930] (-) TimerEvent: {}
+[4.149964] (-) TimerEvent: {}
+[4.252064] (-) TimerEvent: {}
+[4.353840] (-) TimerEvent: {}
+[4.454863] (-) TimerEvent: {}
+[4.557129] (-) TimerEvent: {}
+[4.657994] (-) TimerEvent: {}
+[4.766917] (-) TimerEvent: {}
+[4.867959] (-) TimerEvent: {}
+[4.970633] (-) TimerEvent: {}
+[5.074249] (-) TimerEvent: {}
+[5.177856] (-) TimerEvent: {}
+[5.278925] (-) TimerEvent: {}
+[5.379795] (-) TimerEvent: {}
+[5.444290] (client_server) StdoutLine: {'line': b'running egg_info\n'}
+[5.480202] (-) TimerEvent: {}
+[5.486155] (client_server) StdoutLine: {'line': b'writing ../../build/client_server/client_server.egg-info/PKG-INFO\n'}
+[5.501273] (client_server) StdoutLine: {'line': b'writing dependency_links to ../../build/client_server/client_server.egg-info/dependency_links.txt\n'}
+[5.512735] (client_server) StdoutLine: {'line': b'writing entry points to ../../build/client_server/client_server.egg-info/entry_points.txt\n'}
+[5.525085] (client_server) StdoutLine: {'line': b'writing requirements to ../../build/client_server/client_server.egg-info/requires.txt\n'}
+[5.533893] (client_server) StdoutLine: {'line': b'writing top-level names to ../../build/client_server/client_server.egg-info/top_level.txt\n'}
+[5.583010] (-) TimerEvent: {}
+[5.678240] (client_server) StdoutLine: {'line': b"reading manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'\n"}
+[5.683351] (-) TimerEvent: {}
+[5.786791] (client_server) StdoutLine: {'line': b"writing manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'\n"}
+[5.788898] (-) TimerEvent: {}
+[5.794058] (client_server) StdoutLine: {'line': b'running build\n'}
+[5.796099] (client_server) StdoutLine: {'line': b'running build_py\n'}
+[5.825011] (client_server) StdoutLine: {'line': b'copying client_server/hello_world.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server\n'}
+[5.891372] (-) TimerEvent: {}
+[5.896936] (client_server) StdoutLine: {'line': b'running install\n'}
+[5.914622] (client_server) StdoutLine: {'line': b'running install_lib\n'}
+[5.992020] (-) TimerEvent: {}
+[6.081502] (client_server) StdoutLine: {'line': b'copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/hello_world.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server\n'}
+[6.093001] (-) TimerEvent: {}
+[6.194612] (-) TimerEvent: {}
+[6.298709] (-) TimerEvent: {}
+[6.368725] (client_server) StdoutLine: {'line': b'byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/hello_world.py to hello_world.cpython-312.pyc\n'}
+[6.400202] (-) TimerEvent: {}
+[6.502376] (-) TimerEvent: {}
+[6.584529] (client_server) StdoutLine: {'line': b'running install_data\n'}
+[6.603908] (-) TimerEvent: {}
+[6.694648] (client_server) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.704380] (-) TimerEvent: {}
+[6.770628] (client_server) StdoutLine: {'line': b"removing '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[6.806406] (-) TimerEvent: {}
+[6.907824] (-) TimerEvent: {}
+[6.992531] (client_server) StdoutLine: {'line': b'Copying ../../build/client_server/client_server.egg-info to /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info\n'}
+[7.009325] (-) TimerEvent: {}
+[7.111016] (-) TimerEvent: {}
+[7.215101] (-) TimerEvent: {}
+[7.318221] (-) TimerEvent: {}
+[7.421066] (-) TimerEvent: {}
+[7.524740] (-) TimerEvent: {}
+[7.626959] (-) TimerEvent: {}
+[7.729340] (-) TimerEvent: {}
+[7.832368] (-) TimerEvent: {}
+[7.850195] (client_server) StdoutLine: {'line': b'running install_scripts\n'}
+[7.934043] (-) TimerEvent: {}
+[8.037397] (-) TimerEvent: {}
+[8.139888] (-) TimerEvent: {}
+[8.243686] (-) TimerEvent: {}
+[8.346946] (-) TimerEvent: {}
+[8.449937] (-) TimerEvent: {}
+[8.553408] (-) TimerEvent: {}
+[8.656976] (-) TimerEvent: {}
+[8.659740] (client_server) StdoutLine: {'line': b'Installing helloNode script to /workspaces/AI For Robotics/install/client_server/lib/client_server\n'}
+[8.724367] (client_server) StdoutLine: {'line': b"writing list of installed files to '/workspaces/AI For Robotics/build/client_server/install.log'\n"}
+[8.757702] (-) TimerEvent: {}
+[8.785767] (client_server) CommandEnded: {'returncode': 0}
+[8.859552] (-) TimerEvent: {}
+[8.961773] (-) TimerEvent: {}
+[9.063491] (-) TimerEvent: {}
+[9.165047] (-) TimerEvent: {}
+[9.268614] (-) TimerEvent: {}
+[9.372042] (-) TimerEvent: {}
+[9.473431] (-) TimerEvent: {}
+[9.574768] (-) TimerEvent: {}
+[9.665568] (client_server) JobEnded: {'identifier': 'client_server', 'rc': 0}
+[9.698853] (-) TimerEvent: {}
+[9.700100] (-) EventReactorShutdown: {}
