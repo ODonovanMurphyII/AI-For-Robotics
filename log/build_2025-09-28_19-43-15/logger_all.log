@@ -1,0 +1,207 @@
+[0.129s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.130s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e99e55fcc50>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e99e55fc9b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e99e55fc9b0>>, mixin_verb=('build',))
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.190s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.192s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.193s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.198s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/AI For Robotics'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extension 'colcon_pkg'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extensions ['colcon_meta']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extension 'colcon_meta'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extensions ['ros']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/client_server) by extension 'ros'
+[0.274s] DEBUG:colcon.colcon_core.package_identification:Package 'src/client_server' with type 'ros.ament_python' and name 'client_server'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ros'
+[0.291s] DEBUG:colcon.colcon_core.package_identification:Package 'src/custom_interfaces' with type 'ros.ament_cmake' and name 'custom_interfaces'
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.292s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.292s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.292s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.318s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.319s] DEBUG:colcon.colcon_core.verb:Building package 'custom_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/AI For Robotics/build/custom_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/AI For Robotics/install/custom_interfaces', 'merge_install': False, 'path': '/workspaces/AI For Robotics/src/custom_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'cmake_args' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'cmake_target' from command line to 'None'
+[0.319s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'cmake_clean_cache' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'cmake_clean_first' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'cmake_force_configure' from command line to 'False'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'ament_cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'catkin_cmake_args' from command line to 'None'
+[0.320s] Level 5:colcon.colcon_core.verb:set package 'client_server' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.321s] DEBUG:colcon.colcon_core.verb:Building package 'client_server' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/AI For Robotics/build/client_server', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/AI For Robotics/install/client_server', 'merge_install': False, 'path': '/workspaces/AI For Robotics/src/client_server', 'symlink_install': False, 'test_result_base': None}
+[0.321s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.322s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.322s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/AI For Robotics/src/custom_interfaces' with build type 'ament_cmake'
+[0.323s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/AI For Robotics/src/custom_interfaces'
+[0.325s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.326s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.326s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.422s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/AI For Robotics/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/AI For Robotics/build/custom_interfaces -- -j12 -l12
+[3.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/AI For Robotics/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --build /workspaces/AI For Robotics/build/custom_interfaces -- -j12 -l12
+[3.516s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/AI For Robotics/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/AI For Robotics/build/custom_interfaces
+[11.869s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[11.873s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/AI For Robotics/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted /usr/bin/cmake --install /workspaces/AI For Robotics/build/custom_interfaces
+[11.875s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces' for CMake module files
+[12.237s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces' for CMake config files
+[12.527s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[12.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[12.552s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[12.573s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[12.604s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/lib'
+[12.612s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'ld_library_path_lib')
+[12.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.ps1'
+[12.638s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.dsv'
+[12.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.sh'
+[12.683s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/bin'
+[12.686s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[12.691s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages'
+[12.696s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'pythonpath')
+[12.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.ps1'
+[12.721s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.dsv'
+[12.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.sh'
+[12.771s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/bin'
+[12.774s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[12.817s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[12.942s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.sh'
+[13.295s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.bash'
+[13.435s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[13.486s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/AI For Robotics/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[13.590s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[13.591s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces' for CMake module files
+[14.237s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces' for CMake config files
+[14.587s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[14.588s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[14.615s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[14.639s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[14.672s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/lib'
+[14.687s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'ld_library_path_lib')
+[14.688s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.ps1'
+[14.726s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.dsv'
+[14.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.sh'
+[14.800s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/bin'
+[14.803s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[14.806s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages'
+[14.812s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'pythonpath')
+[14.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.ps1'
+[14.836s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.dsv'
+[14.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.sh'
+[14.896s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/custom_interfaces/bin'
+[14.899s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[14.935s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[14.958s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.sh'
+[14.980s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.bash'
+[15.006s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[15.028s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/AI For Robotics/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[15.048s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspaces/AI For Robotics/src/client_server' with build type 'ament_python'
+[15.048s] Level 1:colcon.colcon_core.shell:create_environment_hook('client_server', 'ament_prefix_path')
+[15.049s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/client_server/share/client_server/hook/ament_prefix_path.ps1'
+[15.081s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/client_server/share/client_server/hook/ament_prefix_path.dsv'
+[15.117s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/client_server/share/client_server/hook/ament_prefix_path.sh'
+[15.152s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.153s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.175s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspaces/AI For Robotics/src/client_server'
+[16.176s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.177s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.237s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/AI For Robotics/src/client_server': AMENT_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/AI For Robotics/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/client_server build --build-base /workspaces/AI For Robotics/build/client_server/build install --record /workspaces/AI For Robotics/build/client_server/install.log --single-version-externally-managed install_data
+[20.644s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server' for CMake module files
+[20.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/AI For Robotics/src/client_server' returned '0': AMENT_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/AI For Robotics/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/client_server build --build-base /workspaces/AI For Robotics/build/client_server/build install --record /workspaces/AI For Robotics/build/client_server/install.log --single-version-externally-managed install_data
+[20.747s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server' for CMake config files
+[20.908s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server/lib'
+[20.916s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server/bin'
+[20.918s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server/lib/pkgconfig/client_server.pc'
+[20.921s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages'
+[20.926s] Level 1:colcon.colcon_core.shell:create_environment_hook('client_server', 'pythonpath')
+[20.927s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/client_server/share/client_server/hook/pythonpath.ps1'
+[20.951s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/AI For Robotics/install/client_server/share/client_server/hook/pythonpath.dsv'
+[20.974s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/AI For Robotics/install/client_server/share/client_server/hook/pythonpath.sh'
+[20.998s] Level 1:colcon.colcon_core.environment:checking '/workspaces/AI For Robotics/install/client_server/bin'
+[21.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(client_server)
+[21.001s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/client_server/share/client_server/package.ps1'
+[21.024s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/AI For Robotics/install/client_server/share/client_server/package.dsv'
+[21.046s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/client_server/share/client_server/package.sh'
+[21.070s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/client_server/share/client_server/package.bash'
+[21.090s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/AI For Robotics/install/client_server/share/client_server/package.zsh'
+[21.112s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/AI For Robotics/install/client_server/share/colcon-core/packages/client_server)
+[21.131s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[21.132s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[21.132s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[21.132s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[21.157s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[21.158s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[21.158s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[21.159s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[21.163s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[21.164s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[21.166s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/AI For Robotics/install/local_setup.ps1'
+[21.203s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/AI For Robotics/install/_local_setup_util_ps1.py'
+[21.291s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/AI For Robotics/install/setup.ps1'
+[21.427s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/AI For Robotics/install/local_setup.sh'
+[21.605s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/AI For Robotics/install/_local_setup_util_sh.py'
+[21.723s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/AI For Robotics/install/setup.sh'
+[21.779s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/AI For Robotics/install/local_setup.bash'
+[21.803s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/AI For Robotics/install/setup.bash'
+[21.830s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/AI For Robotics/install/local_setup.zsh'
+[21.850s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/AI For Robotics/install/setup.zsh'

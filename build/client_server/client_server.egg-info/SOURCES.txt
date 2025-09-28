@@ -11,6 +11,9 @@ setup.py
 client_server/__init__.py
 client_server/client.py
 client_server/server.py
+launch/client.launch.py
+launch/launcher.launch.py
+launch/server.launch.py
 resource/client_server
 test/test_copyright.py
 test/test_flake8.py

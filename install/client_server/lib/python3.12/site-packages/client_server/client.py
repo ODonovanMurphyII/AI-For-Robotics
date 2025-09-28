@@ -21,7 +21,7 @@ def main(args=None):
             future = number_client.send_request([10, 0, 5, -20, 13, 7, -9, -6])
             rclpy.spin_until_future_complete(number_client, future)
             responce = future.result()
-            number_client.get_logger().info(f"The average is, {responce.average}")
+            number_client.get_logger().info(f"The average is: {responce.average}")
     except  (KeyboardInterrupt, ExternalShutdownException):
         pass
 

@@ -32,8 +32,8 @@ class NumberServer(Node):
         count = len(request.numbers)
         response.average = float(total_sum) / float(count)
 
-        self.get_logger().info(f"Calculated average: {response.average}/n")
-        print("Sum: ", total_sum, "count: ", count)
+        #self.get_logger().info(f"Calculated average: {response.average}\n")
+        #print("Sum: ", total_sum, "count: ", count)
         return response
 
 def main(args=None):

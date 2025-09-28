@@ -6,6 +6,9 @@
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__pycache__/__init__.cpython-312.pyc
 /workspaces/AI For Robotics/install/client_server/share/ament_index/resource_index/packages/client_server
 /workspaces/AI For Robotics/install/client_server/share/client_server/package.xml
+/workspaces/AI For Robotics/install/client_server/share/client_server/launch/client.launch.py
+/workspaces/AI For Robotics/install/client_server/share/client_server/launch/launcher.launch.py
+/workspaces/AI For Robotics/install/client_server/share/client_server/launch/server.launch.py
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info/dependency_links.txt
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info/entry_points.txt
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info/PKG-INFO

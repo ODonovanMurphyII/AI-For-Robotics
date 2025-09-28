@@ -1,0 +1,24 @@
+[4.172s] Invoking command in '/workspaces/AI For Robotics/src/client_server': AMENT_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/AI For Robotics/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/client_server build --build-base /workspaces/AI For Robotics/build/client_server/build install --record /workspaces/AI For Robotics/build/client_server/install.log --single-version-externally-managed install_data
+[6.020s] running egg_info
+[6.072s] writing ../../build/client_server/client_server.egg-info/PKG-INFO
+[6.085s] writing dependency_links to ../../build/client_server/client_server.egg-info/dependency_links.txt
+[6.096s] writing entry points to ../../build/client_server/client_server.egg-info/entry_points.txt
+[6.105s] writing requirements to ../../build/client_server/client_server.egg-info/requires.txt
+[6.112s] writing top-level names to ../../build/client_server/client_server.egg-info/top_level.txt
+[6.271s] reading manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'
+[6.406s] writing manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'
+[6.410s] running build
+[6.412s] running build_py
+[6.489s] running install
+[6.506s] running install_lib
+[6.771s] running install_data
+[6.828s] creating /workspaces/AI For Robotics/install/client_server/share/client_server/launch
+[6.846s] copying launch/launcher.launch.py -> /workspaces/AI For Robotics/install/client_server/share/client_server/launch
+[6.875s] running install_egg_info
+[6.936s] removing '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info' (and everything under it)
+[7.065s] Copying ../../build/client_server/client_server.egg-info to /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info
+[7.526s] running install_scripts
+[8.100s] Installing client script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+[8.126s] Installing server script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+[8.151s] writing list of installed files to '/workspaces/AI For Robotics/build/client_server/install.log'
+[8.209s] Invoked command in '/workspaces/AI For Robotics/src/client_server' returned '0': AMENT_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/AI For Robotics/install/custom_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/AI For Robotics/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/client_server build --build-base /workspaces/AI For Robotics/build/client_server/build install --record /workspaces/AI For Robotics/build/client_server/install.log --single-version-externally-managed install_data
