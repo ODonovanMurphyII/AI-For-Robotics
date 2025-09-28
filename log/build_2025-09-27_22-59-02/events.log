@@ -1,0 +1,1105 @@
+[0.000000] (-) TimerEvent: {}
+[0.000738] (custom_interfaces) JobQueued: {'identifier': 'custom_interfaces', 'dependencies': OrderedDict()}
+[0.001192] (client_server) JobQueued: {'identifier': 'client_server', 'dependencies': OrderedDict({'custom_interfaces': '/workspaces/AI For Robotics/install/custom_interfaces'})}
+[0.001629] (custom_interfaces) JobStarted: {'identifier': 'custom_interfaces'}
+[0.097137] (-) TimerEvent: {}
+[0.100989] (custom_interfaces) JobProgress: {'identifier': 'custom_interfaces', 'progress': 'cmake'}
+[0.162659] (custom_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/workspaces/AI For Robotics/src/custom_interfaces', '-DCMAKE_INSTALL_PREFIX=/workspaces/AI For Robotics/install/custom_interfaces'], 'cwd': '/workspaces/AI For Robotics/build/custom_interfaces', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '35ea01c11c86', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/workspaces/AI For Robotics/install/custom_interfaces/lib:/opt/ros/kilted/opt/zenoh_cpp_vendor/lib:/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/helpers/browser.sh', 'HOME': '/root', 'TERM_PROGRAM_VERSION': '1.104.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-3e565541-4b99-4b92-b473-9e54bdc17343.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'WAYLAND_DISPLAY': 'vscode-wayland-7b7a5673-73fe-452e-94ff-da9c9b3a4bd8.sock', 'COLCON_PREFIX_PATH': '/workspaces/AI For Robotics/install', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-fc5105d1-ca62-4e39-8043-2353b8029c39.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/tmp/user/0', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/.X11-unix/X16","/root/.gnupg/S.gpg-agent"]', 'DISPLAY': ':16', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-41abbef5de18569e.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/b1654eb07201981a014bd7b15584da9a/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/user/0/vscode-git-138cbd0364.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/workspaces/AI For Robotics/install/client_server:/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'REMOTE_CONTAINERS_DISPLAY_SOCK': '/tmp/.X11-unix/X16', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/AI For Robotics/build/custom_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted'}), 'shell': False}
+[0.197409] (-) TimerEvent: {}
+[0.299688] (-) TimerEvent: {}
+[0.400651] (-) TimerEvent: {}
+[0.502166] (-) TimerEvent: {}
+[0.602955] (-) TimerEvent: {}
+[0.705294] (-) TimerEvent: {}
+[0.796466] (custom_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.805413] (-) TimerEvent: {}
+[0.907636] (-) TimerEvent: {}
+[1.009625] (-) TimerEvent: {}
+[1.110647] (-) TimerEvent: {}
+[1.153144] (custom_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.210960] (-) TimerEvent: {}
+[1.283741] (custom_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.313191] (-) TimerEvent: {}
+[1.414307] (-) TimerEvent: {}
+[1.516281] (-) TimerEvent: {}
+[1.618088] (-) TimerEvent: {}
+[1.720745] (-) TimerEvent: {}
+[1.821763] (-) TimerEvent: {}
+[1.922937] (-) TimerEvent: {}
+[2.024287] (-) TimerEvent: {}
+[2.125442] (-) TimerEvent: {}
+[2.226365] (-) TimerEvent: {}
+[2.327604] (-) TimerEvent: {}
+[2.429773] (-) TimerEvent: {}
+[2.491167] (custom_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.532062] (-) TimerEvent: {}
+[2.568536] (custom_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.570873] (custom_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.572903] (custom_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.633992] (-) TimerEvent: {}
+[2.677767] (custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.735164] (-) TimerEvent: {}
+[2.836073] (-) TimerEvent: {}
+[2.937377] (-) TimerEvent: {}
+[3.040575] (-) TimerEvent: {}
+[3.141900] (-) TimerEvent: {}
+[3.242682] (-) TimerEvent: {}
+[3.343768] (-) TimerEvent: {}
+[3.445061] (-) TimerEvent: {}
+[3.545799] (-) TimerEvent: {}
+[3.646793] (-) TimerEvent: {}
+[3.748110] (-) TimerEvent: {}
+[3.849169] (-) TimerEvent: {}
+[3.907977] (custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.949663] (-) TimerEvent: {}
+[4.003287] (custom_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.007783] (custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.010095] (custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.050148] (-) TimerEvent: {}
+[4.151226] (-) TimerEvent: {}
+[4.197270] (custom_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)\n'}
+[4.251490] (-) TimerEvent: {}
+[4.353314] (-) TimerEvent: {}
+[4.454669] (-) TimerEvent: {}
+[4.555954] (-) TimerEvent: {}
+[4.657403] (-) TimerEvent: {}
+[4.759414] (-) TimerEvent: {}
+[4.862434] (-) TimerEvent: {}
+[4.963739] (-) TimerEvent: {}
+[5.065218] (-) TimerEvent: {}
+[5.166598] (-) TimerEvent: {}
+[5.267953] (-) TimerEvent: {}
+[5.369416] (-) TimerEvent: {}
+[5.470857] (-) TimerEvent: {}
+[5.573695] (-) TimerEvent: {}
+[5.676789] (-) TimerEvent: {}
+[5.777953] (-) TimerEvent: {}
+[5.881256] (-) TimerEvent: {}
+[5.982680] (-) TimerEvent: {}
+[6.084729] (-) TimerEvent: {}
+[6.185767] (-) TimerEvent: {}
+[6.287400] (-) TimerEvent: {}
+[6.391357] (-) TimerEvent: {}
+[6.456502] (custom_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[6.491814] (-) TimerEvent: {}
+[6.594390] (-) TimerEvent: {}
+[6.698911] (-) TimerEvent: {}
+[6.800874] (-) TimerEvent: {}
+[6.902923] (-) TimerEvent: {}
+[7.004546] (-) TimerEvent: {}
+[7.105712] (-) TimerEvent: {}
+[7.206759] (-) TimerEvent: {}
+[7.309683] (-) TimerEvent: {}
+[7.411201] (-) TimerEvent: {}
+[7.513120] (-) TimerEvent: {}
+[7.614083] (-) TimerEvent: {}
+[7.716853] (-) TimerEvent: {}
+[7.817981] (-) TimerEvent: {}
+[7.882857] (custom_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.7.1 (/opt/ros/kilted/share/rosidl_default_generators/cmake)\n'}
+[7.918609] (-) TimerEvent: {}
+[8.015891] (custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[8.018765] (-) TimerEvent: {}
+[8.119648] (-) TimerEvent: {}
+[8.221007] (-) TimerEvent: {}
+[8.323662] (-) TimerEvent: {}
+[8.426601] (-) TimerEvent: {}
+[8.527854] (-) TimerEvent: {}
+[8.630464] (-) TimerEvent: {}
+[8.733521] (-) TimerEvent: {}
+[8.835848] (-) TimerEvent: {}
+[8.939713] (-) TimerEvent: {}
+[9.024988] (custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.040171] (-) TimerEvent: {}
+[9.141608] (-) TimerEvent: {}
+[9.243090] (-) TimerEvent: {}
+[9.346278] (-) TimerEvent: {}
+[9.448150] (-) TimerEvent: {}
+[9.550371] (-) TimerEvent: {}
+[9.652885] (-) TimerEvent: {}
+[9.756177] (-) TimerEvent: {}
+[9.775527] (custom_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.9.5 (/opt/ros/kilted/share/rosidl_adapter/cmake)\n'}
+[9.857953] (-) TimerEvent: {}
+[9.959886] (-) TimerEvent: {}
+[10.061393] (-) TimerEvent: {}
+[10.162909] (-) TimerEvent: {}
+[10.264360] (-) TimerEvent: {}
+[10.365652] (-) TimerEvent: {}
+[10.467051] (-) TimerEvent: {}
+[10.568267] (-) TimerEvent: {}
+[10.670287] (-) TimerEvent: {}
+[10.773343] (-) TimerEvent: {}
+[10.875469] (-) TimerEvent: {}
+[10.977052] (-) TimerEvent: {}
+[11.079607] (-) TimerEvent: {}
+[11.180597] (-) TimerEvent: {}
+[11.284058] (-) TimerEvent: {}
+[11.385825] (-) TimerEvent: {}
+[11.488233] (-) TimerEvent: {}
+[11.590820] (-) TimerEvent: {}
+[11.693197] (-) TimerEvent: {}
+[11.795943] (-) TimerEvent: {}
+[11.897660] (-) TimerEvent: {}
+[11.998675] (-) TimerEvent: {}
+[12.101971] (-) TimerEvent: {}
+[12.203083] (-) TimerEvent: {}
+[12.269995] (custom_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros_core: 0.14.3 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)\n'}
+[12.303414] (-) TimerEvent: {}
+[12.405437] (-) TimerEvent: {}
+[12.506966] (-) TimerEvent: {}
+[12.608258] (-) TimerEvent: {}
+[12.709658] (-) TimerEvent: {}
+[12.810853] (-) TimerEvent: {}
+[12.912079] (-) TimerEvent: {}
+[13.013537] (-) TimerEvent: {}
+[13.114534] (-) TimerEvent: {}
+[13.216088] (-) TimerEvent: {}
+[13.317583] (-) TimerEvent: {}
+[13.418714] (-) TimerEvent: {}
+[13.519934] (-) TimerEvent: {}
+[13.621952] (-) TimerEvent: {}
+[13.724861] (-) TimerEvent: {}
+[13.826030] (-) TimerEvent: {}
+[13.928269] (-) TimerEvent: {}
+[13.933264] (custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[14.028738] (-) TimerEvent: {}
+[14.129684] (-) TimerEvent: {}
+[14.231396] (-) TimerEvent: {}
+[14.332573] (-) TimerEvent: {}
+[14.435343] (-) TimerEvent: {}
+[14.536362] (-) TimerEvent: {}
+[14.639681] (-) TimerEvent: {}
+[14.740731] (-) TimerEvent: {}
+[14.841818] (-) TimerEvent: {}
+[14.942997] (-) TimerEvent: {}
+[15.045818] (-) TimerEvent: {}
+[15.147163] (-) TimerEvent: {}
+[15.248543] (-) TimerEvent: {}
+[15.350095] (-) TimerEvent: {}
+[15.451251] (-) TimerEvent: {}
+[15.552535] (-) TimerEvent: {}
+[15.653458] (-) TimerEvent: {}
+[15.754644] (-) TimerEvent: {}
+[15.856752] (-) TimerEvent: {}
+[15.958008] (-) TimerEvent: {}
+[16.058968] (-) TimerEvent: {}
+[16.160123] (-) TimerEvent: {}
+[16.250157] (custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[16.260479] (-) TimerEvent: {}
+[16.361652] (-) TimerEvent: {}
+[16.465035] (-) TimerEvent: {}
+[16.566661] (-) TimerEvent: {}
+[16.667941] (-) TimerEvent: {}
+[16.769071] (-) TimerEvent: {}
+[16.870324] (-) TimerEvent: {}
+[16.971651] (-) TimerEvent: {}
+[17.073438] (-) TimerEvent: {}
+[17.175220] (-) TimerEvent: {}
+[17.278539] (-) TimerEvent: {}
+[17.381492] (-) TimerEvent: {}
+[17.484669] (-) TimerEvent: {}
+[17.587489] (-) TimerEvent: {}
+[17.690597] (custom_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[17.693866] (-) TimerEvent: {}
+[17.795501] (-) TimerEvent: {}
+[17.897060] (-) TimerEvent: {}
+[17.998359] (-) TimerEvent: {}
+[18.099779] (-) TimerEvent: {}
+[18.201646] (-) TimerEvent: {}
+[18.303381] (-) TimerEvent: {}
+[18.380479] (custom_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)\n'}
+[18.403612] (-) TimerEvent: {}
+[18.504746] (-) TimerEvent: {}
+[18.605816] (-) TimerEvent: {}
+[18.707045] (-) TimerEvent: {}
+[18.808649] (-) TimerEvent: {}
+[18.911384] (-) TimerEvent: {}
+[19.012846] (-) TimerEvent: {}
+[19.113951] (-) TimerEvent: {}
+[19.215285] (-) TimerEvent: {}
+[19.316590] (-) TimerEvent: {}
+[19.420563] (-) TimerEvent: {}
+[19.522614] (-) TimerEvent: {}
+[19.628401] (-) TimerEvent: {}
+[19.732801] (-) TimerEvent: {}
+[19.835405] (-) TimerEvent: {}
+[19.938104] (-) TimerEvent: {}
+[20.039918] (-) TimerEvent: {}
+[20.141808] (-) TimerEvent: {}
+[20.244112] (-) TimerEvent: {}
+[20.346422] (-) TimerEvent: {}
+[20.449435] (-) TimerEvent: {}
+[20.551694] (-) TimerEvent: {}
+[20.653714] (-) TimerEvent: {}
+[20.755693] (-) TimerEvent: {}
+[20.856618] (-) TimerEvent: {}
+[20.892133] (custom_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[20.959176] (-) TimerEvent: {}
+[21.060332] (-) TimerEvent: {}
+[21.161835] (-) TimerEvent: {}
+[21.263830] (-) TimerEvent: {}
+[21.366228] (-) TimerEvent: {}
+[21.467940] (-) TimerEvent: {}
+[21.569013] (-) TimerEvent: {}
+[21.644291] (custom_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[21.669979] (-) TimerEvent: {}
+[21.773512] (-) TimerEvent: {}
+[21.876088] (-) TimerEvent: {}
+[21.978634] (-) TimerEvent: {}
+[22.082143] (-) TimerEvent: {}
+[22.184377] (-) TimerEvent: {}
+[22.287756] (-) TimerEvent: {}
+[22.377754] (custom_interfaces) StdoutLine: {'line': b'-- Configuring done (22.1s)\n'}
+[22.388652] (-) TimerEvent: {}
+[22.490535] (-) TimerEvent: {}
+[22.592560] (-) TimerEvent: {}
+[22.694140] (-) TimerEvent: {}
+[22.797519] (-) TimerEvent: {}
+[22.898665] (-) TimerEvent: {}
+[22.999806] (-) TimerEvent: {}
+[23.102724] (-) TimerEvent: {}
+[23.205116] (-) TimerEvent: {}
+[23.307644] (-) TimerEvent: {}
+[23.409806] (-) TimerEvent: {}
+[23.512139] (-) TimerEvent: {}
+[23.615628] (-) TimerEvent: {}
+[23.717906] (-) TimerEvent: {}
+[23.820237] (-) TimerEvent: {}
+[23.922585] (-) TimerEvent: {}
+[24.023564] (-) TimerEvent: {}
+[24.126449] (-) TimerEvent: {}
+[24.227274] (-) TimerEvent: {}
+[24.332576] (-) TimerEvent: {}
+[24.442678] (-) TimerEvent: {}
+[24.543609] (-) TimerEvent: {}
+[24.649803] (-) TimerEvent: {}
+[24.759099] (-) TimerEvent: {}
+[24.863223] (-) TimerEvent: {}
+[24.965609] (-) TimerEvent: {}
+[25.068081] (-) TimerEvent: {}
+[25.169368] (-) TimerEvent: {}
+[25.271470] (-) TimerEvent: {}
+[25.374503] (-) TimerEvent: {}
+[25.399546] (custom_interfaces) StdoutLine: {'line': b'-- Generating done (2.8s)\n'}
+[25.475960] (-) TimerEvent: {}
+[25.578247] (-) TimerEvent: {}
+[25.681752] (-) TimerEvent: {}
+[25.784409] (-) TimerEvent: {}
+[25.886957] (-) TimerEvent: {}
+[25.990097] (-) TimerEvent: {}
+[26.093452] (-) TimerEvent: {}
+[26.197145] (-) TimerEvent: {}
+[26.300395] (-) TimerEvent: {}
+[26.401383] (-) TimerEvent: {}
+[26.503642] (-) TimerEvent: {}
+[26.573397] (custom_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/AI For Robotics/build/custom_interfaces\n'}
+[26.582323] (custom_interfaces) CommandEnded: {'returncode': 0}
+[26.591756] (custom_interfaces) JobProgress: {'identifier': 'custom_interfaces', 'progress': 'build'}
+[26.602182] (custom_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/AI For Robotics/build/custom_interfaces', '--', '-j12', '-l12'], 'cwd': '/workspaces/AI For Robotics/build/custom_interfaces', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '35ea01c11c86', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/workspaces/AI For Robotics/install/custom_interfaces/lib:/opt/ros/kilted/opt/zenoh_cpp_vendor/lib:/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/helpers/browser.sh', 'HOME': '/root', 'TERM_PROGRAM_VERSION': '1.104.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-3e565541-4b99-4b92-b473-9e54bdc17343.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'WAYLAND_DISPLAY': 'vscode-wayland-7b7a5673-73fe-452e-94ff-da9c9b3a4bd8.sock', 'COLCON_PREFIX_PATH': '/workspaces/AI For Robotics/install', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-fc5105d1-ca62-4e39-8043-2353b8029c39.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/tmp/user/0', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/.X11-unix/X16","/root/.gnupg/S.gpg-agent"]', 'DISPLAY': ':16', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-41abbef5de18569e.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/b1654eb07201981a014bd7b15584da9a/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/user/0/vscode-git-138cbd0364.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/workspaces/AI For Robotics/install/client_server:/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'REMOTE_CONTAINERS_DISPLAY_SOCK': '/tmp/.X11-unix/X16', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/AI For Robotics/build/custom_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted'}), 'shell': False}
+[26.604657] (-) TimerEvent: {}
+[26.705518] (-) TimerEvent: {}
+[26.807922] (-) TimerEvent: {}
+[26.910838] (-) TimerEvent: {}
+[27.012913] (-) TimerEvent: {}
+[27.114093] (-) TimerEvent: {}
+[27.215259] (-) TimerEvent: {}
+[27.234236] (custom_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[27.315647] (-) TimerEvent: {}
+[27.334715] (custom_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_custom_interfaces\n'}
+[27.416128] (-) TimerEvent: {}
+[27.517685] (-) TimerEvent: {}
+[27.619285] (-) TimerEvent: {}
+[27.720710] (-) TimerEvent: {}
+[27.773222] (custom_interfaces) StdoutLine: {'line': b'[  2%] Built target custom_interfaces__rosidl_generator_type_description\n'}
+[27.821236] (-) TimerEvent: {}
+[27.924285] (-) TimerEvent: {}
+[27.980780] (custom_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[28.024637] (-) TimerEvent: {}
+[28.127635] (-) TimerEvent: {}
+[28.176437] (custom_interfaces) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[28.228103] (-) TimerEvent: {}
+[28.319530] (custom_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[28.324450] (custom_interfaces) StdoutLine: {'line': b'creating custom_interfaces.egg-info\n'}
+[28.328346] (-) TimerEvent: {}
+[28.396088] (custom_interfaces) StdoutLine: {'line': b'writing custom_interfaces.egg-info/PKG-INFO\n'}
+[28.411709] (custom_interfaces) StdoutLine: {'line': b'writing dependency_links to custom_interfaces.egg-info/dependency_links.txt\n'}
+[28.428673] (-) TimerEvent: {}
+[28.432375] (custom_interfaces) StdoutLine: {'line': b'writing top-level names to custom_interfaces.egg-info/top_level.txt\n'}
+[28.449598] (custom_interfaces) StdoutLine: {'line': b"writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'\n"}
+[28.529513] (-) TimerEvent: {}
+[28.631165] (-) TimerEvent: {}
+[28.653953] (custom_interfaces) StdoutLine: {'line': b"reading manifest file 'custom_interfaces.egg-info/SOURCES.txt'\n"}
+[28.724124] (custom_interfaces) StdoutLine: {'line': b"writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'\n"}
+[28.731536] (-) TimerEvent: {}
+[28.832867] (-) TimerEvent: {}
+[28.846734] (custom_interfaces) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_custom_interfaces_egg\n'}
+[28.933424] (-) TimerEvent: {}
+[29.034788] (-) TimerEvent: {}
+[29.070940] (custom_interfaces) StdoutLine: {'line': b'[  8%] Built target custom_interfaces__cpp\n'}
+[29.135109] (-) TimerEvent: {}
+[29.236302] (-) TimerEvent: {}
+[29.338857] (-) TimerEvent: {}
+[29.357642] (custom_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/data_types__description.c.o\x1b[0m\n'}
+[29.375326] (custom_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/data_types__functions.c.o\x1b[0m\n'}
+[29.394064] (custom_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/data_types__type_support.c.o\x1b[0m\n'}
+[29.440695] (-) TimerEvent: {}
+[29.543495] (-) TimerEvent: {}
+[29.646018] (-) TimerEvent: {}
+[29.749404] (-) TimerEvent: {}
+[29.803916] (custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libcustom_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[29.849564] (-) TimerEvent: {}
+[29.951496] (-) TimerEvent: {}
+[30.052461] (-) TimerEvent: {}
+[30.155093] (-) TimerEvent: {}
+[30.256907] (-) TimerEvent: {}
+[30.335361] (custom_interfaces) StdoutLine: {'line': b'[ 20%] Built target custom_interfaces__rosidl_generator_c\n'}
+[30.357546] (-) TimerEvent: {}
+[30.460176] (-) TimerEvent: {}
+[30.562545] (-) TimerEvent: {}
+[30.673560] (-) TimerEvent: {}
+[30.705506] (custom_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[30.729766] (custom_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[30.734317] (custom_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[30.740286] (custom_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[30.751984] (custom_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[30.771296] (custom_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[30.774913] (-) TimerEvent: {}
+[30.876602] (-) TimerEvent: {}
+[30.979897] (-) TimerEvent: {}
+[31.081948] (-) TimerEvent: {}
+[31.184004] (-) TimerEvent: {}
+[31.286457] (-) TimerEvent: {}
+[31.389876] (-) TimerEvent: {}
+[31.495904] (-) TimerEvent: {}
+[31.597486] (-) TimerEvent: {}
+[31.699386] (-) TimerEvent: {}
+[31.801072] (-) TimerEvent: {}
+[31.828825] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_typesupport_c/custom_interfaces/srv/data_types__type_support.cpp' has modification time 1.4 s in the future\n"}
+[31.848515] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_typesupport_cpp/custom_interfaces/srv/data_types__type_support.cpp' has modification time 1.4 s in the future\n"}
+[31.901552] (-) TimerEvent: {}
+[31.917371] (custom_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/srv/data_types__type_support.cpp.o\x1b[0m\n'}
+[31.954582] (custom_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/srv/data_types__type_support.cpp.o\x1b[0m\n'}
+[32.001845] (-) TimerEvent: {}
+[32.063446] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/data_types__type_support.cpp' has modification time 1.4 s in the future\n"}
+[32.087581] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/data_types__type_support.c' has modification time 1.4 s in the future\n"}
+[32.102291] (-) TimerEvent: {}
+[32.158772] (custom_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/data_types__type_support.cpp.o\x1b[0m\n'}
+[32.194881] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/data_types__type_support_c.cpp' has modification time 1.4 s in the future\n"}
+[32.199874] (custom_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/data_types__type_support.c.o\x1b[0m\n'}
+[32.204649] (-) TimerEvent: {}
+[32.231746] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/data_types__type_support.cpp' has modification time 1.3 s in the future\n"}
+[32.293302] (custom_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/data_types__type_support_c.cpp.o\x1b[0m\n'}
+[32.305329] (-) TimerEvent: {}
+[32.332009] (custom_interfaces) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/data_types__type_support.cpp.o\x1b[0m\n'}
+[32.405966] (-) TimerEvent: {}
+[32.508107] (-) TimerEvent: {}
+[32.609836] (-) TimerEvent: {}
+[32.711710] (-) TimerEvent: {}
+[32.813622] (-) TimerEvent: {}
+[32.848868] (custom_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[32.913844] (-) TimerEvent: {}
+[33.015466] (-) TimerEvent: {}
+[33.117527] (-) TimerEvent: {}
+[33.219468] (-) TimerEvent: {}
+[33.257092] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[33.320033] (-) TimerEvent: {}
+[33.367886] (custom_interfaces) StdoutLine: {'line': b'[ 61%] Built target custom_interfaces__rosidl_typesupport_c\n'}
+[33.375034] (custom_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libcustom_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[33.420823] (-) TimerEvent: {}
+[33.522328] (-) TimerEvent: {}
+[33.624064] (-) TimerEvent: {}
+[33.725534] (-) TimerEvent: {}
+[33.789253] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[33.825856] (-) TimerEvent: {}
+[33.893478] (custom_interfaces) StdoutLine: {'line': b'[ 61%] Built target custom_interfaces__rosidl_typesupport_introspection_c\n'}
+[33.926213] (-) TimerEvent: {}
+[34.027962] (-) TimerEvent: {}
+[34.129511] (-) TimerEvent: {}
+[34.231422] (-) TimerEvent: {}
+[34.333018] (-) TimerEvent: {}
+[34.434426] (-) TimerEvent: {}
+[34.536497] (-) TimerEvent: {}
+[34.602086] (custom_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[34.637359] (-) TimerEvent: {}
+[34.738880] (-) TimerEvent: {}
+[34.840657] (-) TimerEvent: {}
+[34.941996] (-) TimerEvent: {}
+[35.043534] (-) TimerEvent: {}
+[35.146815] (-) TimerEvent: {}
+[35.248196] (-) TimerEvent: {}
+[35.262628] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[35.348635] (-) TimerEvent: {}
+[35.356643] (custom_interfaces) StdoutLine: {'line': b'[ 64%] Built target custom_interfaces__rosidl_typesupport_cpp\n'}
+[35.408727] (custom_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[35.449077] (custom_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[35.452058] (-) TimerEvent: {}
+[35.553487] (-) TimerEvent: {}
+[35.656081] (-) TimerEvent: {}
+[35.759217] (-) TimerEvent: {}
+[35.860578] (-) TimerEvent: {}
+[35.865132] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[35.941183] (custom_interfaces) StdoutLine: {'line': b'[ 70%] Built target custom_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[35.962060] (-) TimerEvent: {}
+[35.987453] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[36.062371] (-) TimerEvent: {}
+[36.064675] (custom_interfaces) StdoutLine: {'line': b'[ 70%] Built target custom_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[36.167569] (-) TimerEvent: {}
+[36.274911] (-) TimerEvent: {}
+[36.360980] (custom_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[36.375226] (-) TimerEvent: {}
+[36.480504] (-) TimerEvent: {}
+[36.585825] (-) TimerEvent: {}
+[36.689091] (-) TimerEvent: {}
+[36.790506] (-) TimerEvent: {}
+[36.893546] (-) TimerEvent: {}
+[36.922503] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[36.988695] (custom_interfaces) StdoutLine: {'line': b'[ 73%] Built target custom_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[36.993658] (-) TimerEvent: {}
+[37.095878] (-) TimerEvent: {}
+[37.136063] (custom_interfaces) StdoutLine: {'line': b'[ 73%] Built target custom_interfaces\n'}
+[37.197807] (-) TimerEvent: {}
+[37.299415] (-) TimerEvent: {}
+[37.344507] (custom_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[37.400141] (-) TimerEvent: {}
+[37.503209] (-) TimerEvent: {}
+[37.605070] (-) TimerEvent: {}
+[37.707087] (-) TimerEvent: {}
+[37.808201] (-) TimerEvent: {}
+[37.909449] (-) TimerEvent: {}
+[37.935788] (custom_interfaces) StdoutLine: {'line': b'[ 76%] Built target custom_interfaces__py\n'}
+[38.013035] (-) TimerEvent: {}
+[38.112634] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'rosidl_generator_py/custom_interfaces/srv/_data_types_s.c' has modification time 0.99 s in the future\n"}
+[38.114542] (-) TimerEvent: {}
+[38.180267] (custom_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/srv/_data_types_s.c.o\x1b[0m\n'}
+[38.215427] (-) TimerEvent: {}
+[38.317880] (-) TimerEvent: {}
+[38.421132] (-) TimerEvent: {}
+[38.522896] (-) TimerEvent: {}
+[38.625558] (-) TimerEvent: {}
+[38.727855] (-) TimerEvent: {}
+[38.830430] (-) TimerEvent: {}
+[38.935353] (-) TimerEvent: {}
+[39.038374] (-) TimerEvent: {}
+[39.141784] (-) TimerEvent: {}
+[39.244289] (-) TimerEvent: {}
+[39.269498] (custom_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libcustom_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[39.348057] (-) TimerEvent: {}
+[39.457364] (-) TimerEvent: {}
+[39.551767] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[39.559056] (-) TimerEvent: {}
+[39.610234] (custom_interfaces) StdoutLine: {'line': b'[ 82%] Built target custom_interfaces__rosidl_generator_py\n'}
+[39.659505] (-) TimerEvent: {}
+[39.761030] (-) TimerEvent: {}
+[39.793017] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'libcustom_interfaces__rosidl_generator_py.so' has modification time 0.85 s in the future\n"}
+[39.795309] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'libcustom_interfaces__rosidl_generator_py.so' has modification time 0.85 s in the future\n"}
+[39.822726] (custom_interfaces) StderrLine: {'line': b"gmake[2]: Warning: File 'libcustom_interfaces__rosidl_generator_py.so' has modification time 0.82 s in the future\n"}
+[39.832630] (custom_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[39.836704] (custom_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[39.861419] (-) TimerEvent: {}
+[39.864572] (custom_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[39.963739] (-) TimerEvent: {}
+[40.064911] (-) TimerEvent: {}
+[40.168437] (-) TimerEvent: {}
+[40.269652] (-) TimerEvent: {}
+[40.371818] (-) TimerEvent: {}
+[40.474234] (-) TimerEvent: {}
+[40.575753] (-) TimerEvent: {}
+[40.667277] (custom_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[40.676450] (-) TimerEvent: {}
+[40.777633] (-) TimerEvent: {}
+[40.878977] (-) TimerEvent: {}
+[40.880203] (custom_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[40.927939] (custom_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[40.979276] (-) TimerEvent: {}
+[41.013996] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[41.079756] (-) TimerEvent: {}
+[41.146645] (custom_interfaces) StdoutLine: {'line': b'[100%] Built target custom_interfaces_s__rosidl_typesupport_c\n'}
+[41.180184] (-) TimerEvent: {}
+[41.283194] (-) TimerEvent: {}
+[41.388414] (-) TimerEvent: {}
+[41.497845] (-) TimerEvent: {}
+[41.600160] (-) TimerEvent: {}
+[41.625602] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[41.700751] (-) TimerEvent: {}
+[41.709502] (custom_interfaces) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[41.735829] (custom_interfaces) StdoutLine: {'line': b'[100%] Built target custom_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[41.801294] (-) TimerEvent: {}
+[41.820838] (custom_interfaces) StdoutLine: {'line': b'[100%] Built target custom_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[41.901572] (-) TimerEvent: {}
+[42.003223] (-) TimerEvent: {}
+[42.104724] (-) TimerEvent: {}
+[42.205928] (-) TimerEvent: {}
+[42.278711] (custom_interfaces) CommandEnded: {'returncode': 0}
+[42.306265] (-) TimerEvent: {}
+[42.336687] (custom_interfaces) JobProgress: {'identifier': 'custom_interfaces', 'progress': 'install'}
+[42.388442] (custom_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/AI For Robotics/build/custom_interfaces'], 'cwd': '/workspaces/AI For Robotics/build/custom_interfaces', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '35ea01c11c86', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/workspaces/AI For Robotics/install/custom_interfaces/lib:/opt/ros/kilted/opt/zenoh_cpp_vendor/lib:/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/helpers/browser.sh', 'HOME': '/root', 'TERM_PROGRAM_VERSION': '1.104.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-3e565541-4b99-4b92-b473-9e54bdc17343.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'WAYLAND_DISPLAY': 'vscode-wayland-7b7a5673-73fe-452e-94ff-da9c9b3a4bd8.sock', 'COLCON_PREFIX_PATH': '/workspaces/AI For Robotics/install', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-fc5105d1-ca62-4e39-8043-2353b8029c39.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/tmp/user/0', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/.X11-unix/X16","/root/.gnupg/S.gpg-agent"]', 'DISPLAY': ':16', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-41abbef5de18569e.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/b1654eb07201981a014bd7b15584da9a/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/user/0/vscode-git-138cbd0364.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/workspaces/AI For Robotics/install/client_server:/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'REMOTE_CONTAINERS_DISPLAY_SOCK': '/tmp/.X11-unix/X16', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/AI For Robotics/build/custom_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted'}), 'shell': False}
+[42.406669] (-) TimerEvent: {}
+[42.444159] (custom_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[42.507165] (-) TimerEvent: {}
+[42.592770] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/rosidl_interfaces/custom_interfaces\n'}
+[42.608477] (-) TimerEvent: {}
+[42.710107] (-) TimerEvent: {}
+[42.819671] (-) TimerEvent: {}
+[42.836124] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/srv/DataTypes.json\n'}
+[42.920379] (-) TimerEvent: {}
+[42.965097] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces\n'}
+[43.020873] (-) TimerEvent: {}
+[43.027735] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg\n'}
+[43.121630] (-) TimerEvent: {}
+[43.123166] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[43.222619] (-) TimerEvent: {}
+[43.315891] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv\n'}
+[43.323148] (-) TimerEvent: {}
+[43.386928] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/data_types.h\n'}
+[43.425151] (-) TimerEvent: {}
+[43.527738] (-) TimerEvent: {}
+[43.529589] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail\n'}
+[43.630258] (-) TimerEvent: {}
+[43.637979] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__description.c\n'}
+[43.732242] (-) TimerEvent: {}
+[43.822161] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__functions.c\n'}
+[43.833073] (-) TimerEvent: {}
+[43.934836] (-) TimerEvent: {}
+[43.999422] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__functions.h\n'}
+[44.035157] (-) TimerEvent: {}
+[44.136494] (-) TimerEvent: {}
+[44.200524] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__struct.h\n'}
+[44.237317] (-) TimerEvent: {}
+[44.338489] (-) TimerEvent: {}
+[44.381211] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.c\n'}
+[44.438717] (-) TimerEvent: {}
+[44.541499] (-) TimerEvent: {}
+[44.563102] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.h\n'}
+[44.641930] (-) TimerEvent: {}
+[44.744809] (-) TimerEvent: {}
+[44.781149] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/library_path.sh\n'}
+[44.845385] (-) TimerEvent: {}
+[44.909089] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/library_path.dsv\n'}
+[44.946597] (-) TimerEvent: {}
+[45.034575] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so\n'}
+[45.046794] (-) TimerEvent: {}
+[45.147794] (-) TimerEvent: {}
+[45.216286] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so" to ""\n'}
+[45.239332] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces\n'}
+[45.248325] (-) TimerEvent: {}
+[45.282738] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg\n'}
+[45.337655] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[45.349238] (-) TimerEvent: {}
+[45.450836] (-) TimerEvent: {}
+[45.477871] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv\n'}
+[45.531484] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail\n'}
+[45.551098] (-) TimerEvent: {}
+[45.594439] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_fastrtps_c.h\n'}
+[45.651372] (-) TimerEvent: {}
+[45.749285] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[45.751493] (-) TimerEvent: {}
+[45.853873] (-) TimerEvent: {}
+[45.927040] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[45.953490] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces\n'}
+[45.955102] (-) TimerEvent: {}
+[45.998668] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg\n'}
+[46.055435] (-) TimerEvent: {}
+[46.059539] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[46.156823] (-) TimerEvent: {}
+[46.219009] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv\n'}
+[46.258213] (-) TimerEvent: {}
+[46.281806] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail\n'}
+[46.343858] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_introspection_c.h\n'}
+[46.358383] (-) TimerEvent: {}
+[46.459696] (-) TimerEvent: {}
+[46.510913] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.c\n'}
+[46.561132] (-) TimerEvent: {}
+[46.663653] (-) TimerEvent: {}
+[46.678762] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[46.766082] (-) TimerEvent: {}
+[46.833210] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[46.856911] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so\n'}
+[46.866851] (-) TimerEvent: {}
+[46.970642] (-) TimerEvent: {}
+[47.017980] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[47.040310] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces\n'}
+[47.071029] (-) TimerEvent: {}
+[47.083854] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg\n'}
+[47.135833] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[47.173402] (-) TimerEvent: {}
+[47.276811] (-) TimerEvent: {}
+[47.293243] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv\n'}
+[47.352435] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/data_types.hpp\n'}
+[47.379018] (-) TimerEvent: {}
+[47.481400] (-) TimerEvent: {}
+[47.494747] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail\n'}
+[47.580223] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__builder.hpp\n'}
+[47.582181] (-) TimerEvent: {}
+[47.683331] (-) TimerEvent: {}
+[47.760422] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__struct.hpp\n'}
+[47.784080] (-) TimerEvent: {}
+[47.887068] (-) TimerEvent: {}
+[47.939748] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__traits.hpp\n'}
+[47.989605] (-) TimerEvent: {}
+[48.092493] (-) TimerEvent: {}
+[48.130726] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.hpp\n'}
+[48.193473] (-) TimerEvent: {}
+[48.295299] (-) TimerEvent: {}
+[48.305674] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces\n'}
+[48.353722] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg\n'}
+[48.397521] (-) TimerEvent: {}
+[48.413313] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[48.499229] (-) TimerEvent: {}
+[48.567185] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv\n'}
+[48.600377] (-) TimerEvent: {}
+[48.625232] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail\n'}
+[48.691203] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[48.701088] (-) TimerEvent: {}
+[48.802978] (-) TimerEvent: {}
+[48.858295] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/dds_fastrtps\n'}
+[48.905249] (-) TimerEvent: {}
+[48.943451] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[49.005560] (-) TimerEvent: {}
+[49.106353] (-) TimerEvent: {}
+[49.130252] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[49.161282] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces\n'}
+[49.208500] (-) TimerEvent: {}
+[49.225736] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv\n'}
+[49.299122] (custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail\n'}
+[49.309263] (-) TimerEvent: {}
+[49.368272] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_introspection_cpp.hpp\n'}
+[49.410833] (-) TimerEvent: {}
+[49.513235] (-) TimerEvent: {}
+[49.582183] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.cpp\n'}
+[49.615408] (-) TimerEvent: {}
+[49.718391] (-) TimerEvent: {}
+[49.821259] (-) TimerEvent: {}
+[49.923344] (-) TimerEvent: {}
+[49.924240] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[50.023869] (-) TimerEvent: {}
+[50.125446] (-) TimerEvent: {}
+[50.176754] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[50.204405] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so\n'}
+[50.227391] (-) TimerEvent: {}
+[50.328715] (-) TimerEvent: {}
+[50.424879] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[50.429008] (-) TimerEvent: {}
+[50.457447] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.sh\n'}
+[50.529542] (-) TimerEvent: {}
+[50.594418] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.dsv\n'}
+[50.629724] (-) TimerEvent: {}
+[50.724068] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info\n'}
+[50.730162] (-) TimerEvent: {}
+[50.807473] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[50.832037] (-) TimerEvent: {}
+[50.941249] (-) TimerEvent: {}
+[50.989607] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[51.041474] (-) TimerEvent: {}
+[51.142533] (-) TimerEvent: {}
+[51.207914] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[51.242949] (-) TimerEvent: {}
+[51.345588] (-) TimerEvent: {}
+[51.431505] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[51.445790] (-) TimerEvent: {}
+[51.548086] (-) TimerEvent: {}
+[51.592621] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces\n'}
+[51.648552] (-) TimerEvent: {}
+[51.683612] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so\n'}
+[51.749174] (-) TimerEvent: {}
+[51.850055] (-) TimerEvent: {}
+[51.869337] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[51.950355] (-) TimerEvent: {}
+[52.051561] (-) TimerEvent: {}
+[52.154967] (-) TimerEvent: {}
+[52.256961] (-) TimerEvent: {}
+[52.360196] (-) TimerEvent: {}
+[52.390234] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[52.460898] (-) TimerEvent: {}
+[52.564962] (-) TimerEvent: {}
+[52.666732] (-) TimerEvent: {}
+[52.737980] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv\n'}
+[52.767092] (-) TimerEvent: {}
+[52.864040] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_data_types.py\n'}
+[52.867356] (-) TimerEvent: {}
+[52.969617] (-) TimerEvent: {}
+[53.072241] (-) TimerEvent: {}
+[53.162170] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_data_types_s.c\n'}
+[53.173051] (-) TimerEvent: {}
+[53.276061] (-) TimerEvent: {}
+[53.379766] (-) TimerEvent: {}
+[53.483179] (-) TimerEvent: {}
+[53.509391] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py\n'}
+[53.584472] (-) TimerEvent: {}
+[53.687221] (-) TimerEvent: {}
+[53.788595] (-) TimerEvent: {}
+[53.792642] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[53.890832] (-) TimerEvent: {}
+[53.994268] (-) TimerEvent: {}
+[54.067213] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[54.095226] (-) TimerEvent: {}
+[54.197457] (-) TimerEvent: {}
+[54.299858] (-) TimerEvent: {}
+[54.317115] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[54.400365] (-) TimerEvent: {}
+[54.503856] (-) TimerEvent: {}
+[54.574449] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py\n'}
+[54.604915] (-) TimerEvent: {}
+[54.707233] (-) TimerEvent: {}
+[54.810209] (-) TimerEvent: {}
+[54.911993] (-) TimerEvent: {}
+[55.013851] (-) TimerEvent: {}
+[55.115056] (-) TimerEvent: {}
+[55.217414] (-) TimerEvent: {}
+[55.318739] (-) TimerEvent: {}
+[55.421201] (-) TimerEvent: {}
+[55.522846] (-) TimerEvent: {}
+[55.625867] (-) TimerEvent: {}
+[55.729071] (-) TimerEvent: {}
+[55.830024] (-) TimerEvent: {}
+[55.921368] (custom_interfaces) StdoutLine: {'line': b"Listing '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces'...\n"}
+[55.923634] (custom_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py'...\n"}
+[55.927022] (custom_interfaces) StdoutLine: {'line': b"Listing '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv'...\n"}
+[55.930166] (-) TimerEvent: {}
+[55.930916] (custom_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py'...\n"}
+[55.933343] (custom_interfaces) StdoutLine: {'line': b"Compiling '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_data_types.py'...\n"}
+[56.031984] (-) TimerEvent: {}
+[56.045809] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[56.134029] (-) TimerEvent: {}
+[56.236541] (-) TimerEvent: {}
+[56.294708] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[56.338771] (-) TimerEvent: {}
+[56.408839] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[56.439164] (-) TimerEvent: {}
+[56.542224] (-) TimerEvent: {}
+[56.644718] (-) TimerEvent: {}
+[56.657495] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[56.746992] (-) TimerEvent: {}
+[56.773732] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so\n'}
+[56.849098] (-) TimerEvent: {}
+[56.952592] (-) TimerEvent: {}
+[57.005501] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[57.029309] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so\n'}
+[57.053865] (-) TimerEvent: {}
+[57.155898] (-) TimerEvent: {}
+[57.200663] (custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so" to ""\n'}
+[57.236814] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/srv/DataTypes.idl\n'}
+[57.257585] (-) TimerEvent: {}
+[57.358808] (-) TimerEvent: {}
+[57.380048] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/srv/DataTypes.srv\n'}
+[57.460037] (-) TimerEvent: {}
+[57.557480] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/package_run_dependencies/custom_interfaces\n'}
+[57.560166] (-) TimerEvent: {}
+[57.663336] (-) TimerEvent: {}
+[57.757137] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/parent_prefix_path/custom_interfaces\n'}
+[57.763925] (-) TimerEvent: {}
+[57.866279] (-) TimerEvent: {}
+[57.901678] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.sh\n'}
+[57.967871] (-) TimerEvent: {}
+[58.002604] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.dsv\n'}
+[58.069688] (-) TimerEvent: {}
+[58.111138] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/path.sh\n'}
+[58.171737] (-) TimerEvent: {}
+[58.216813] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/path.dsv\n'}
+[58.273911] (-) TimerEvent: {}
+[58.329485] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.bash\n'}
+[58.376083] (-) TimerEvent: {}
+[58.439027] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.sh\n'}
+[58.478294] (-) TimerEvent: {}
+[58.540084] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.zsh\n'}
+[58.578999] (-) TimerEvent: {}
+[58.642403] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.dsv\n'}
+[58.679543] (-) TimerEvent: {}
+[58.747694] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.dsv\n'}
+[58.782047] (-) TimerEvent: {}
+[58.883016] (-) TimerEvent: {}
+[58.892795] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/packages/custom_interfaces\n'}
+[58.983400] (-) TimerEvent: {}
+[59.075766] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport.cmake\n'}
+[59.083915] (-) TimerEvent: {}
+[59.185688] (-) TimerEvent: {}
+[59.224017] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[59.285888] (-) TimerEvent: {}
+[59.370120] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[59.386695] (-) TimerEvent: {}
+[59.492654] (-) TimerEvent: {}
+[59.497343] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[59.594105] (-) TimerEvent: {}
+[59.638374] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[59.696535] (-) TimerEvent: {}
+[59.773144] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[59.798271] (-) TimerEvent: {}
+[59.900659] (-) TimerEvent: {}
+[59.915642] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[60.003103] (-) TimerEvent: {}
+[60.047813] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[60.103429] (-) TimerEvent: {}
+[60.181337] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cppExport.cmake\n'}
+[60.204067] (-) TimerEvent: {}
+[60.307168] (-) TimerEvent: {}
+[60.333358] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[60.409631] (-) TimerEvent: {}
+[60.477039] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[60.510333] (-) TimerEvent: {}
+[60.613126] (-) TimerEvent: {}
+[60.715821] (-) TimerEvent: {}
+[60.732245] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[60.816190] (-) TimerEvent: {}
+[60.904183] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[60.917387] (-) TimerEvent: {}
+[61.019775] (-) TimerEvent: {}
+[61.080590] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[61.121173] (-) TimerEvent: {}
+[61.223849] (-) TimerEvent: {}
+[61.235286] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[61.324743] (-) TimerEvent: {}
+[61.403690] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport.cmake\n'}
+[61.426397] (-) TimerEvent: {}
+[61.528997] (-) TimerEvent: {}
+[61.539026] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[61.630771] (-) TimerEvent: {}
+[61.690622] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[61.732838] (-) TimerEvent: {}
+[61.820056] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[61.833402] (-) TimerEvent: {}
+[61.936280] (-) TimerEvent: {}
+[61.952791] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[62.038756] (-) TimerEvent: {}
+[62.083185] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[62.141295] (-) TimerEvent: {}
+[62.211478] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[62.242571] (-) TimerEvent: {}
+[62.345784] (-) TimerEvent: {}
+[62.346525] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[62.446108] (-) TimerEvent: {}
+[62.512596] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[62.548039] (-) TimerEvent: {}
+[62.649315] (-) TimerEvent: {}
+[62.679987] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig.cmake\n'}
+[62.754120] (-) TimerEvent: {}
+[62.855526] (-) TimerEvent: {}
+[62.958041] (-) TimerEvent: {}
+[63.063869] (-) TimerEvent: {}
+[63.142721] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig-version.cmake\n'}
+[63.164765] (-) TimerEvent: {}
+[63.271572] (-) TimerEvent: {}
+[63.379067] (-) TimerEvent: {}
+[63.481218] (-) TimerEvent: {}
+[63.593797] (-) TimerEvent: {}
+[63.696833] (-) TimerEvent: {}
+[63.703750] (custom_interfaces) StdoutLine: {'line': b'-- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.xml\n'}
+[63.797698] (-) TimerEvent: {}
+[63.899353] (-) TimerEvent: {}
+[63.980019] (custom_interfaces) CommandEnded: {'returncode': 0}
+[64.029421] (-) TimerEvent: {}
+[64.135649] (-) TimerEvent: {}
+[64.238760] (-) TimerEvent: {}
+[64.340437] (-) TimerEvent: {}
+[64.441666] (-) TimerEvent: {}
+[64.543399] (-) TimerEvent: {}
+[64.645241] (-) TimerEvent: {}
+[64.746188] (-) TimerEvent: {}
+[64.848294] (-) TimerEvent: {}
+[64.949771] (-) TimerEvent: {}
+[65.051048] (-) TimerEvent: {}
+[65.152440] (-) TimerEvent: {}
+[65.253642] (-) TimerEvent: {}
+[65.355634] (-) TimerEvent: {}
+[65.457050] (-) TimerEvent: {}
+[65.558171] (-) TimerEvent: {}
+[65.660647] (-) TimerEvent: {}
+[65.764034] (-) TimerEvent: {}
+[65.867093] (-) TimerEvent: {}
+[65.969864] (-) TimerEvent: {}
+[66.070756] (-) TimerEvent: {}
+[66.172665] (-) TimerEvent: {}
+[66.274603] (-) TimerEvent: {}
+[66.377085] (-) TimerEvent: {}
+[66.477741] (-) TimerEvent: {}
+[66.579432] (-) TimerEvent: {}
+[66.682036] (-) TimerEvent: {}
+[66.783963] (-) TimerEvent: {}
+[66.887109] (custom_interfaces) JobEnded: {'identifier': 'custom_interfaces', 'rc': 0}
+[66.905110] (-) TimerEvent: {}
+[66.905646] (client_server) JobStarted: {'identifier': 'client_server'}
+[67.005374] (-) TimerEvent: {}
+[67.106480] (-) TimerEvent: {}
+[67.207526] (-) TimerEvent: {}
+[67.309732] (-) TimerEvent: {}
+[67.411847] (-) TimerEvent: {}
+[67.515109] (-) TimerEvent: {}
+[67.616855] (-) TimerEvent: {}
+[67.719808] (-) TimerEvent: {}
+[67.823237] (-) TimerEvent: {}
+[67.926246] (-) TimerEvent: {}
+[68.029009] (-) TimerEvent: {}
+[68.131168] (-) TimerEvent: {}
+[68.232555] (-) TimerEvent: {}
+[68.335391] (-) TimerEvent: {}
+[68.437656] (-) TimerEvent: {}
+[68.540033] (-) TimerEvent: {}
+[68.643466] (-) TimerEvent: {}
+[68.745258] (-) TimerEvent: {}
+[68.846462] (-) TimerEvent: {}
+[68.948843] (-) TimerEvent: {}
+[69.050225] (-) TimerEvent: {}
+[69.151990] (-) TimerEvent: {}
+[69.253909] (-) TimerEvent: {}
+[69.356175] (-) TimerEvent: {}
+[69.460002] (-) TimerEvent: {}
+[69.562590] (-) TimerEvent: {}
+[69.664235] (-) TimerEvent: {}
+[69.766388] (-) TimerEvent: {}
+[69.868887] (-) TimerEvent: {}
+[69.970460] (-) TimerEvent: {}
+[70.072075] (-) TimerEvent: {}
+[70.174704] (-) TimerEvent: {}
+[70.277635] (-) TimerEvent: {}
+[70.380181] (-) TimerEvent: {}
+[70.483940] (-) TimerEvent: {}
+[70.587912] (-) TimerEvent: {}
+[70.691059] (-) TimerEvent: {}
+[70.794203] (-) TimerEvent: {}
+[70.895275] (-) TimerEvent: {}
+[70.998401] (-) TimerEvent: {}
+[71.101639] (-) TimerEvent: {}
+[71.204304] (-) TimerEvent: {}
+[71.308052] (-) TimerEvent: {}
+[71.414931] (-) TimerEvent: {}
+[71.518071] (-) TimerEvent: {}
+[71.621221] (-) TimerEvent: {}
+[71.725260] (-) TimerEvent: {}
+[71.827848] (-) TimerEvent: {}
+[71.929879] (-) TimerEvent: {}
+[72.032906] (-) TimerEvent: {}
+[72.136250] (-) TimerEvent: {}
+[72.238957] (-) TimerEvent: {}
+[72.342151] (-) TimerEvent: {}
+[72.444318] (-) TimerEvent: {}
+[72.547808] (-) TimerEvent: {}
+[72.650137] (-) TimerEvent: {}
+[72.752948] (-) TimerEvent: {}
+[72.856471] (-) TimerEvent: {}
+[72.957757] (-) TimerEvent: {}
+[73.059385] (-) TimerEvent: {}
+[73.161942] (-) TimerEvent: {}
+[73.263462] (-) TimerEvent: {}
+[73.366729] (-) TimerEvent: {}
+[73.468167] (-) TimerEvent: {}
+[73.571722] (-) TimerEvent: {}
+[73.674336] (-) TimerEvent: {}
+[73.777341] (-) TimerEvent: {}
+[73.886298] (-) TimerEvent: {}
+[73.988660] (-) TimerEvent: {}
+[74.090926] (-) TimerEvent: {}
+[74.194027] (-) TimerEvent: {}
+[74.302502] (-) TimerEvent: {}
+[74.405237] (-) TimerEvent: {}
+[74.507685] (-) TimerEvent: {}
+[74.612180] (-) TimerEvent: {}
+[74.715540] (-) TimerEvent: {}
+[74.751028] (client_server) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/client_server', 'build', '--build-base', '/workspaces/AI For Robotics/build/client_server/build', 'install', '--record', '/workspaces/AI For Robotics/build/client_server/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspaces/AI For Robotics/src/client_server', 'env': {'PYTHON_BASIC_REPL': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/kilted/share', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/gz_sim_vendor/share/gz:/opt/ros/kilted/opt/sdformat_vendor/share/gz:/opt/ros/kilted/opt/gz_gui_vendor/share/gz:/opt/ros/kilted/opt/gz_transport_vendor/share/gz:/opt/ros/kilted/opt/gz_rendering_vendor/share/gz:/opt/ros/kilted/opt/gz_plugin_vendor/share/gz:/opt/ros/kilted/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/kilted/opt/gz_msgs_vendor/share/gz:/opt/ros/kilted/opt/gz_common_vendor/share/gz', 'HOSTNAME': '35ea01c11c86', 'GIT_ASKPASS': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/workspaces/AI For Robotics/install/custom_interfaces/lib:/opt/ros/kilted/opt/zenoh_cpp_vendor/lib:/opt/ros/kilted/opt/gz_sim_vendor/lib:/opt/ros/kilted/opt/gz_sensors_vendor/lib:/opt/ros/kilted/opt/gz_physics_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_gui_vendor/lib:/opt/ros/kilted/opt/gz_transport_vendor/lib:/opt/ros/kilted/opt/gz_rendering_vendor/lib:/opt/ros/kilted/opt/gz_plugin_vendor/lib:/opt/ros/kilted/opt/gz_fuel_tools_vendor/lib:/opt/ros/kilted/opt/gz_msgs_vendor/lib:/opt/ros/kilted/opt/gz_common_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_ogre_next_vendor/lib:/opt/ros/kilted/opt/gz_dartsim_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'BROWSER': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/helpers/browser.sh', 'HOME': '/root', 'TERM_PROGRAM_VERSION': '1.104.2', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-3e565541-4b99-4b92-b473-9e54bdc17343.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'WAYLAND_DISPLAY': 'vscode-wayland-7b7a5673-73fe-452e-94ff-da9c9b3a4bd8.sock', 'COLCON_PREFIX_PATH': '/workspaces/AI For Robotics/install', 'ROS_DISTRO': 'kilted', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-fc5105d1-ca62-4e39-8043-2353b8029c39.sock', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/vscode/vscode-server/bin/linux-x64/e3a5acfb517a443235981655413d566533107e92/bin/remote-cli:/opt/ros/kilted/opt/gz_msgs_vendor/bin:/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/opt/gz_ogre_next_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/tmp/user/0', 'REMOTE_CONTAINERS_SOCKETS': '["/tmp/.X11-unix/X16","/root/.gnupg/S.gpg-agent"]', 'DISPLAY': ':16', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-41abbef5de18569e.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/root/.vscode-server/data/User/workspaceStorage/b1654eb07201981a014bd7b15584da9a/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/user/0/vscode-git-138cbd0364.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/workspaces/AI For Robotics/install/client_server:/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted', 'DEBIAN_FRONTEND': 'noninteractive', 'REMOTE_CONTAINERS_DISPLAY_SOCK': '/tmp/.X11-unix/X16', 'SHELL': '/bin/bash', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/workspaces/AI For Robotics/build/client_server', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/AI For Robotics/install/custom_interfaces:/opt/ros/kilted/opt/gz_sim_vendor:/opt/ros/kilted/opt/gz_sensors_vendor:/opt/ros/kilted/opt/gz_physics_vendor:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_gui_vendor:/opt/ros/kilted/opt/gz_transport_vendor:/opt/ros/kilted/opt/gz_rendering_vendor:/opt/ros/kilted/opt/gz_plugin_vendor:/opt/ros/kilted/opt/gz_fuel_tools_vendor:/opt/ros/kilted/opt/gz_msgs_vendor:/opt/ros/kilted/opt/gz_common_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_ogre_next_vendor:/opt/ros/kilted/opt/gz_dartsim_vendor:/opt/ros/kilted/opt/gz_cmake_vendor'}, 'shell': False}
+[74.835447] (-) TimerEvent: {}
+[74.937625] (-) TimerEvent: {}
+[75.041609] (-) TimerEvent: {}
+[75.143972] (-) TimerEvent: {}
+[75.247368] (-) TimerEvent: {}
+[75.349990] (-) TimerEvent: {}
+[75.453130] (-) TimerEvent: {}
+[75.555386] (-) TimerEvent: {}
+[75.658335] (-) TimerEvent: {}
+[75.762152] (-) TimerEvent: {}
+[75.864918] (-) TimerEvent: {}
+[75.967874] (-) TimerEvent: {}
+[76.071490] (-) TimerEvent: {}
+[76.174644] (-) TimerEvent: {}
+[76.277768] (-) TimerEvent: {}
+[76.381257] (-) TimerEvent: {}
+[76.482999] (-) TimerEvent: {}
+[76.584498] (-) TimerEvent: {}
+[76.686554] (-) TimerEvent: {}
+[76.787676] (-) TimerEvent: {}
+[76.888810] (-) TimerEvent: {}
+[76.992076] (-) TimerEvent: {}
+[77.101205] (-) TimerEvent: {}
+[77.202306] (-) TimerEvent: {}
+[77.305426] (-) TimerEvent: {}
+[77.408027] (-) TimerEvent: {}
+[77.509672] (-) TimerEvent: {}
+[77.557229] (client_server) StdoutLine: {'line': b'running egg_info\n'}
+[77.567995] (client_server) StdoutLine: {'line': b'creating ../../build/client_server/client_server.egg-info\n'}
+[77.610753] (-) TimerEvent: {}
+[77.622389] (client_server) StdoutLine: {'line': b'writing ../../build/client_server/client_server.egg-info/PKG-INFO\n'}
+[77.649456] (client_server) StdoutLine: {'line': b'writing dependency_links to ../../build/client_server/client_server.egg-info/dependency_links.txt\n'}
+[77.664053] (client_server) StdoutLine: {'line': b'writing entry points to ../../build/client_server/client_server.egg-info/entry_points.txt\n'}
+[77.675793] (client_server) StdoutLine: {'line': b'writing requirements to ../../build/client_server/client_server.egg-info/requires.txt\n'}
+[77.685128] (client_server) StdoutLine: {'line': b'writing top-level names to ../../build/client_server/client_server.egg-info/top_level.txt\n'}
+[77.700196] (client_server) StdoutLine: {'line': b"writing manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'\n"}
+[77.711812] (-) TimerEvent: {}
+[77.813306] (-) TimerEvent: {}
+[77.866258] (client_server) StdoutLine: {'line': b"reading manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'\n"}
+[77.913765] (-) TimerEvent: {}
+[78.005429] (client_server) StdoutLine: {'line': b"writing manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'\n"}
+[78.014227] (client_server) StdoutLine: {'line': b'running build\n'}
+[78.016055] (-) TimerEvent: {}
+[78.017097] (client_server) StdoutLine: {'line': b'running build_py\n'}
+[78.029662] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/build/client_server/build\n'}
+[78.036038] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/build/client_server/build/lib\n'}
+[78.042817] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/build/client_server/build/lib/client_server\n'}
+[78.064013] (client_server) StdoutLine: {'line': b'copying client_server/client.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server\n'}
+[78.115697] (client_server) StdoutLine: {'line': b'copying client_server/server.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server\n'}
+[78.118059] (-) TimerEvent: {}
+[78.169418] (client_server) StdoutLine: {'line': b'copying client_server/__init__.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server\n'}
+[78.204621] (client_server) StdoutLine: {'line': b'running install\n'}
+[78.218431] (-) TimerEvent: {}
+[78.227613] (client_server) StdoutLine: {'line': b'running install_lib\n'}
+[78.317715] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server\n'}
+[78.320779] (-) TimerEvent: {}
+[78.353968] (client_server) StdoutLine: {'line': b'copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/client.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server\n'}
+[78.421279] (-) TimerEvent: {}
+[78.430856] (client_server) StdoutLine: {'line': b'copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/server.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server\n'}
+[78.512512] (client_server) StdoutLine: {'line': b'copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/__init__.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server\n'}
+[78.521433] (-) TimerEvent: {}
+[78.580558] (client_server) StdoutLine: {'line': b'byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/client.py to client.cpython-312.pyc\n'}
+[78.621587] (-) TimerEvent: {}
+[78.658818] (client_server) StdoutLine: {'line': b'byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/server.py to server.cpython-312.pyc\n'}
+[78.721893] (-) TimerEvent: {}
+[78.751618] (client_server) StdoutLine: {'line': b'byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__init__.py to __init__.cpython-312.pyc\n'}
+[78.822181] (-) TimerEvent: {}
+[78.834605] (client_server) StdoutLine: {'line': b'running install_data\n'}
+[78.852424] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/install/client_server/share/ament_index\n'}
+[78.858674] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/install/client_server/share/ament_index/resource_index\n'}
+[78.866078] (client_server) StdoutLine: {'line': b'creating /workspaces/AI For Robotics/install/client_server/share/ament_index/resource_index/packages\n'}
+[78.892489] (client_server) StdoutLine: {'line': b'copying resource/client_server -> /workspaces/AI For Robotics/install/client_server/share/ament_index/resource_index/packages\n'}
+[78.923730] (-) TimerEvent: {}
+[78.951889] (client_server) StdoutLine: {'line': b'copying package.xml -> /workspaces/AI For Robotics/install/client_server/share/client_server\n'}
+[78.985989] (client_server) StdoutLine: {'line': b'running install_egg_info\n'}
+[79.024131] (-) TimerEvent: {}
+[79.111614] (client_server) StdoutLine: {'line': b'Copying ../../build/client_server/client_server.egg-info to /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info\n'}
+[79.125348] (-) TimerEvent: {}
+[79.227470] (-) TimerEvent: {}
+[79.329087] (-) TimerEvent: {}
+[79.432031] (-) TimerEvent: {}
+[79.534442] (-) TimerEvent: {}
+[79.635754] (-) TimerEvent: {}
+[79.738705] (-) TimerEvent: {}
+[79.840253] (-) TimerEvent: {}
+[79.942859] (-) TimerEvent: {}
+[79.987466] (client_server) StdoutLine: {'line': b'running install_scripts\n'}
+[80.043449] (-) TimerEvent: {}
+[80.145230] (-) TimerEvent: {}
+[80.246655] (-) TimerEvent: {}
+[80.350463] (-) TimerEvent: {}
+[80.452299] (-) TimerEvent: {}
+[80.553787] (-) TimerEvent: {}
+[80.655361] (-) TimerEvent: {}
+[80.756534] (-) TimerEvent: {}
+[80.858155] (-) TimerEvent: {}
+[80.960489] (-) TimerEvent: {}
+[81.062835] (-) TimerEvent: {}
+[81.063774] (client_server) StdoutLine: {'line': b'Installing client script to /workspaces/AI For Robotics/install/client_server/lib/client_server\n'}
+[81.095659] (client_server) StdoutLine: {'line': b'Installing server script to /workspaces/AI For Robotics/install/client_server/lib/client_server\n'}
+[81.132699] (client_server) StdoutLine: {'line': b"writing list of installed files to '/workspaces/AI For Robotics/build/client_server/install.log'\n"}
+[81.163464] (-) TimerEvent: {}
+[81.204737] (client_server) CommandEnded: {'returncode': 0}
+[81.264901] (-) TimerEvent: {}
+[81.366106] (-) TimerEvent: {}
+[81.467543] (-) TimerEvent: {}
+[81.568741] (-) TimerEvent: {}
+[81.672776] (-) TimerEvent: {}
+[81.781090] (-) TimerEvent: {}
+[81.830186] (client_server) JobEnded: {'identifier': 'client_server', 'rc': 0}
+[81.844456] (-) EventReactorShutdown: {}

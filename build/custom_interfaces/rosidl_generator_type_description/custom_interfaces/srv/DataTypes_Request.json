@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "custom_interfaces/srv/DataTypes_Request",
+      "fields": [
+        {
+          "name": "numbers",
+          "type": {
+            "type_id": 152,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "custom_interfaces/srv/DataTypes_Request",
+      "hash_string": "RIHS01_a6050dfd44371e4748e3059f317d7a210212a2a692675a2271f2306ee294b5f4"
+    }
+  ]
+}

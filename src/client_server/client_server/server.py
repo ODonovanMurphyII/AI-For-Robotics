@@ -1,29 +1,46 @@
+#!/usr/bin/env python3
+# Import the service type that was generated from your .srv file
+from custom_interfaces.srv import DataTypes
 import rclpy
 from rclpy.node import Node
 from rclpy.executors import ExternalShutdownException
 
-from example_interfaces.srv import AddTwoInts
 
-class MinimalService(Node):
 
+class NumberServer(Node):
     def __init__(self):
-        super().__init__('minimal_service')
-        self.srv = self.create_service(AddTwoInts, 'add_two_ints', self.add_two_ints_callback)
-        self.get_logger().info('Service is ready and waiting for requests.')
+        super().__init__('number_server')
+        # Create the service, specifying the service type, the service name, and the callback function
+        self.srv = self.create_service(DataTypes, 'number_server', self.average_callback)
+        self.get_logger().info('Average Calculator Service is Ready.')
 
-    def add_two_ints_callback(self, request, response):
-        # Add the two integers from the request
-        response.sum = request.a + request.b
-        self.get_logger().info('Incoming request:\na: %d b: %d' % (request.a, request.b))
-        
-        # Return the response
+    def average_callback(self, request, response):
+        """
+        This function is called when a service request is received.
+        It processes the request and populates the response.
+        """
+        self.get_logger().info(f"Received request to average: {request.numbers}")
+
+        # Check for an empty list to prevent division by zero
+        if not request.numbers:
+            self.get_logger().warn('Received an empty list of numbers.')
+            response.average = 0.0
+            return response
+
+        # Calculate the average
+        total_sum = sum(request.numbers)
+        count = len(request.numbers)
+        response.average = float(total_sum) / float(count)
+
+        self.get_logger().info(f"Calculated average: {response.average}\n")
+        print("Sum: ", total_sum, "count: ", count)
         return response
 
 def main(args=None):
     try:
         with rclpy.init(args=args):
-            minimal_service = MinimalService()
-            rclpy.spin(minimal_service)
+            number_server = NumberServer()
+            rclpy.spin(number_server)
     except (KeyboardInterrupt, ExternalShutdownException):
         pass
 

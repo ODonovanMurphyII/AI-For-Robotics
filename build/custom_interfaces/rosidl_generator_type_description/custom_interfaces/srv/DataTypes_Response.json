@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "custom_interfaces/srv/DataTypes_Response",
+      "fields": [
+        {
+          "name": "average",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "custom_interfaces/srv/DataTypes_Response",
+      "hash_string": "RIHS01_e9a6b930635ef6dbd62cd452d9ef3181bd20d34e03a0dc84ee788af120ade054"
+    }
+  ]
+}

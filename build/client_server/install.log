@@ -1,9 +1,7 @@
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/client.py
-/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/hello_world.py
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/server.py
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__init__.py
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__pycache__/client.cpython-312.pyc
-/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__pycache__/hello_world.cpython-312.pyc
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__pycache__/server.cpython-312.pyc
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/__pycache__/__init__.cpython-312.pyc
 /workspaces/AI For Robotics/install/client_server/share/ament_index/resource_index/packages/client_server
@@ -15,6 +13,5 @@
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info/SOURCES.txt
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info/top_level.txt
 /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info/zip-safe
-/workspaces/AI For Robotics/install/client_server/lib/client_server/clientNode
-/workspaces/AI For Robotics/install/client_server/lib/client_server/helloNode
-/workspaces/AI For Robotics/install/client_server/lib/client_server/serverNode
+/workspaces/AI For Robotics/install/client_server/lib/client_server/client
+/workspaces/AI For Robotics/install/client_server/lib/client_server/server

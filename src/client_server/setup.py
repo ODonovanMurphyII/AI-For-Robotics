@@ -1,7 +1,5 @@
 from setuptools import find_packages, setup
-
 package_name = 'client_server'
-
 setup(
     name=package_name,
     version='0.0.0',
@@ -18,11 +16,8 @@ setup(
     description='TODO: Package description',
     license='TODO: License declaration',
     tests_require=['pytest'],
-    entry_points ={
-        'console_scripts':['helloNode = client_server.hello_world:main',
-                           'clientNode = client_server.client:main',
-                           'serverNode = client_server.server:main'
-                           ]
-    }
-   
+    entry_points={
+        'console_scripts': ['client = client_server.client:main',
+                           'server = client_server.server:main'],
+    },
 )

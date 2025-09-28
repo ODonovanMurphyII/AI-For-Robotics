@@ -1,0 +1,25 @@
+[5.904s] Invoking command in '/workspaces/AI For Robotics/src/client_server': PYTHONPATH=/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/client_server build --build-base /workspaces/AI For Robotics/build/client_server/build install --record /workspaces/AI For Robotics/build/client_server/install.log --single-version-externally-managed install_data
+[8.148s] running egg_info
+[8.217s] writing ../../build/client_server/client_server.egg-info/PKG-INFO
+[8.233s] writing dependency_links to ../../build/client_server/client_server.egg-info/dependency_links.txt
+[8.246s] writing entry points to ../../build/client_server/client_server.egg-info/entry_points.txt
+[8.266s] writing requirements to ../../build/client_server/client_server.egg-info/requires.txt
+[8.278s] writing top-level names to ../../build/client_server/client_server.egg-info/top_level.txt
+[8.502s] reading manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'
+[8.764s] writing manifest file '../../build/client_server/client_server.egg-info/SOURCES.txt'
+[8.775s] running build
+[8.778s] running build_py
+[8.885s] copying client_server/server.py -> /workspaces/AI For Robotics/build/client_server/build/lib/client_server
+[8.992s] running install
+[9.027s] running install_lib
+[9.849s] copying /workspaces/AI For Robotics/build/client_server/build/lib/client_server/server.py -> /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server
+[10.399s] byte-compiling /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server/server.py to server.cpython-312.pyc
+[10.610s] running install_data
+[10.698s] running install_egg_info
+[10.818s] removing '/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info' (and everything under it)
+[10.988s] Copying ../../build/client_server/client_server.egg-info to /workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages/client_server-0.0.0-py3.12.egg-info
+[11.670s] running install_scripts
+[12.692s] Installing client script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+[12.731s] Installing server script to /workspaces/AI For Robotics/install/client_server/lib/client_server
+[12.774s] writing list of installed files to '/workspaces/AI For Robotics/build/client_server/install.log'
+[12.846s] Invoked command in '/workspaces/AI For Robotics/src/client_server' returned '0': PYTHONPATH=/workspaces/AI For Robotics/build/client_server/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages:/workspaces/AI For Robotics/install/client_server/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/client_server build --build-base /workspaces/AI For Robotics/build/client_server/build install --record /workspaces/AI For Robotics/build/client_server/install.log --single-version-externally-managed install_data

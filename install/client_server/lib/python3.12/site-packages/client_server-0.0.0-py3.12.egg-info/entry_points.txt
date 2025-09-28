@@ -1,4 +1,3 @@
 [console_scripts]
-clientNode = client_server.client:main
-helloNode = client_server.hello_world:main
-serverNode = client_server.server:main
+client = client_server.client:main
+server = client_server.server:main

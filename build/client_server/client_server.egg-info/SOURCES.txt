@@ -10,7 +10,6 @@ setup.py
 ../../build/client_server/client_server.egg-info/zip-safe
 client_server/__init__.py
 client_server/client.py
-client_server/hello_world.py
 client_server/server.py
 resource/client_server
 test/test_copyright.py

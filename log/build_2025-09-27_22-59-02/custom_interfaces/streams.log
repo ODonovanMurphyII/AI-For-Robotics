@@ -1,0 +1,252 @@
+[0.182s] Invoking command in '/workspaces/AI For Robotics/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted /usr/bin/cmake /workspaces/AI For Robotics/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/workspaces/AI For Robotics/install/custom_interfaces
+[0.796s] -- The C compiler identification is GNU 13.3.0
+[1.153s] -- The CXX compiler identification is GNU 13.3.0
+[1.283s] -- Detecting C compiler ABI info
+[2.491s] -- Detecting C compiler ABI info - done
+[2.568s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.570s] -- Detecting C compile features
+[2.572s] -- Detecting C compile features - done
+[2.678s] -- Detecting CXX compiler ABI info
+[3.908s] -- Detecting CXX compiler ABI info - done
+[4.005s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.008s] -- Detecting CXX compile features
+[4.012s] -- Detecting CXX compile features - done
+[4.197s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[6.458s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[7.883s] -- Found rosidl_default_generators: 1.7.1 (/opt/ros/kilted/share/rosidl_default_generators/cmake)
+[8.015s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.025s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.775s] -- Found rosidl_adapter: 4.9.5 (/opt/ros/kilted/share/rosidl_adapter/cmake)
+[12.269s] -- Found ament_cmake_ros_core: 0.14.3 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)
+[13.932s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[16.250s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[17.691s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[18.380s] -- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[20.892s] -- Added test 'lint_cmake' to check CMake code style
+[21.644s] -- Added test 'xmllint' to check XML markup files
+[22.377s] -- Configuring done (22.1s)
+[25.399s] -- Generating done (2.8s)
+[26.573s] -- Build files have been written to: /workspaces/AI For Robotics/build/custom_interfaces
+[26.582s] Invoked command in '/workspaces/AI For Robotics/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted /usr/bin/cmake /workspaces/AI For Robotics/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/workspaces/AI For Robotics/install/custom_interfaces
+[26.601s] Invoking command in '/workspaces/AI For Robotics/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted /usr/bin/cmake --build /workspaces/AI For Robotics/build/custom_interfaces -- -j12 -l12
+[27.234s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[27.351s] [  2%] Built target ament_cmake_python_copy_custom_interfaces
+[27.773s] [  2%] Built target custom_interfaces__rosidl_generator_type_description
+[27.984s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[28.178s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[28.320s] running egg_info
+[28.325s] creating custom_interfaces.egg-info
+[28.397s] writing custom_interfaces.egg-info/PKG-INFO
+[28.412s] writing dependency_links to custom_interfaces.egg-info/dependency_links.txt
+[28.433s] writing top-level names to custom_interfaces.egg-info/top_level.txt
+[28.451s] writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[28.654s] reading manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[28.725s] writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[28.847s] [  8%] Built target ament_cmake_python_build_custom_interfaces_egg
+[29.071s] [  8%] Built target custom_interfaces__cpp
+[29.358s] [ 11%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/data_types__description.c.o[0m
+[29.375s] [ 14%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/data_types__functions.c.o[0m
+[29.394s] [ 17%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/data_types__type_support.c.o[0m
+[29.804s] [ 20%] [32m[1mLinking C shared library libcustom_interfaces__rosidl_generator_c.so[0m
+[30.337s] [ 20%] Built target custom_interfaces__rosidl_generator_c
+[30.708s] [ 23%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[30.731s] [ 32%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[30.737s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[30.743s] [ 32%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[30.753s] [ 35%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[30.772s] [ 38%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[31.832s] gmake[2]: Warning: File 'rosidl_typesupport_c/custom_interfaces/srv/data_types__type_support.cpp' has modification time 1.4 s in the future
+[31.850s] gmake[2]: Warning: File 'rosidl_typesupport_cpp/custom_interfaces/srv/data_types__type_support.cpp' has modification time 1.4 s in the future
+[31.920s] [ 41%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/srv/data_types__type_support.cpp.o[0m
+[31.956s] [ 44%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/srv/data_types__type_support.cpp.o[0m
+[32.065s] gmake[2]: Warning: File 'rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/data_types__type_support.cpp' has modification time 1.4 s in the future
+[32.089s] gmake[2]: Warning: File 'rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/data_types__type_support.c' has modification time 1.4 s in the future
+[32.160s] [ 47%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/data_types__type_support.cpp.o[0m
+[32.197s] gmake[2]: Warning: File 'rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/data_types__type_support_c.cpp' has modification time 1.4 s in the future
+[32.202s] [ 50%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/data_types__type_support.c.o[0m
+[32.233s] gmake[2]: Warning: File 'rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/data_types__type_support.cpp' has modification time 1.3 s in the future
+[32.294s] [ 52%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/data_types__type_support_c.cpp.o[0m
+[32.334s] [ 55%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/data_types__type_support.cpp.o[0m
+[32.850s] [ 58%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_c.so[0m
+[33.258s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[33.369s] [ 61%] Built target custom_interfaces__rosidl_typesupport_c
+[33.376s] [ 61%] [32m[1mLinking C shared library libcustom_interfaces__rosidl_typesupport_introspection_c.so[0m
+[33.790s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[33.894s] [ 61%] Built target custom_interfaces__rosidl_typesupport_introspection_c
+[34.602s] [ 64%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_cpp.so[0m
+[35.263s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[35.357s] [ 64%] Built target custom_interfaces__rosidl_typesupport_cpp
+[35.409s] [ 67%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[35.449s] [ 70%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[35.865s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[35.942s] [ 70%] Built target custom_interfaces__rosidl_typesupport_fastrtps_c
+[35.988s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[36.065s] [ 70%] Built target custom_interfaces__rosidl_typesupport_introspection_cpp
+[36.360s] [ 73%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[36.922s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[36.988s] [ 73%] Built target custom_interfaces__rosidl_typesupport_fastrtps_cpp
+[37.137s] [ 73%] Built target custom_interfaces
+[37.345s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[37.935s] [ 76%] Built target custom_interfaces__py
+[38.112s] gmake[2]: Warning: File 'rosidl_generator_py/custom_interfaces/srv/_data_types_s.c' has modification time 0.99 s in the future
+[38.180s] [ 79%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/srv/_data_types_s.c.o[0m
+[39.270s] [ 82%] [32m[1mLinking C shared library libcustom_interfaces__rosidl_generator_py.so[0m
+[39.552s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[39.610s] [ 82%] Built target custom_interfaces__rosidl_generator_py
+[39.793s] gmake[2]: Warning: File 'libcustom_interfaces__rosidl_generator_py.so' has modification time 0.85 s in the future
+[39.795s] gmake[2]: Warning: File 'libcustom_interfaces__rosidl_generator_py.so' has modification time 0.85 s in the future
+[39.822s] gmake[2]: Warning: File 'libcustom_interfaces__rosidl_generator_py.so' has modification time 0.82 s in the future
+[39.833s] [ 88%] [32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[39.836s] [ 88%] [32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[39.864s] [ 91%] [32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[40.667s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so[0m
+[40.879s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[40.928s] [100%] [32m[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[41.018s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[41.149s] [100%] Built target custom_interfaces_s__rosidl_typesupport_c
+[41.628s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[41.711s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[41.736s] [100%] Built target custom_interfaces_s__rosidl_typesupport_introspection_c
+[41.822s] [100%] Built target custom_interfaces_s__rosidl_typesupport_fastrtps_c
+[42.278s] Invoked command in '/workspaces/AI For Robotics/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted /usr/bin/cmake --build /workspaces/AI For Robotics/build/custom_interfaces -- -j12 -l12
+[42.389s] Invoking command in '/workspaces/AI For Robotics/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted /usr/bin/cmake --install /workspaces/AI For Robotics/build/custom_interfaces
+[42.445s] -- Install configuration: ""
+[42.593s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/rosidl_interfaces/custom_interfaces
+[42.836s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/srv/DataTypes.json
+[42.965s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[43.028s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[43.123s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_c__visibility_control.h
+[43.315s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[43.386s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/data_types.h
+[43.529s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[43.638s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__description.c
+[43.822s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__functions.c
+[43.999s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__functions.h
+[44.200s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__struct.h
+[44.380s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.c
+[44.563s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.h
+[44.780s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/library_path.sh
+[44.909s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/library_path.dsv
+[45.034s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so
+[45.216s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so" to ""
+[45.239s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[45.282s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[45.337s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[45.477s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[45.531s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[45.593s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_fastrtps_c.h
+[45.749s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so
+[45.927s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[45.953s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[45.998s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[46.059s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[46.219s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[46.282s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[46.343s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_introspection_c.h
+[46.511s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.c
+[46.678s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so
+[46.833s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[46.856s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so
+[47.017s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so" to ""
+[47.040s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[47.083s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[47.135s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[47.293s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[47.352s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/data_types.hpp
+[47.494s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[47.580s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__builder.hpp
+[47.760s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__struct.hpp
+[47.939s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__traits.hpp
+[48.131s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.hpp
+[48.305s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[48.353s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[48.413s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[48.567s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[48.625s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[48.691s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_fastrtps_cpp.hpp
+[48.858s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/dds_fastrtps
+[48.943s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[49.130s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[49.161s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[49.227s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[49.299s] -- Up-to-date: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[49.368s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__rosidl_typesupport_introspection_cpp.hpp
+[49.582s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/data_types__type_support.cpp
+[49.924s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so
+[50.177s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[50.204s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so
+[50.424s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so" to ""
+[50.457s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.sh
+[50.594s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.dsv
+[50.723s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info
+[50.807s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[50.989s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[51.208s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[51.431s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[51.592s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces
+[51.683s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+[51.869s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[52.392s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+[52.739s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv
+[52.865s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_data_types.py
+[53.162s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_data_types_s.c
+[53.510s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py
+[53.793s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c
+[54.068s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[54.321s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[54.575s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py
+[55.921s] Listing '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces'...
+[55.924s] Compiling '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py'...
+[55.927s] Listing '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv'...
+[55.931s] Compiling '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py'...
+[55.933s] Compiling '/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_data_types.py'...
+[56.045s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[56.294s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[56.408s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+[56.657s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[56.773s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+[57.004s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so" to ""
+[57.028s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so
+[57.200s] -- Set non-toolchain portion of runtime path of "/workspaces/AI For Robotics/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so" to ""
+[57.236s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/srv/DataTypes.idl
+[57.379s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/srv/DataTypes.srv
+[57.557s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/package_run_dependencies/custom_interfaces
+[57.757s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/parent_prefix_path/custom_interfaces
+[57.901s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.sh
+[58.002s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.dsv
+[58.111s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/path.sh
+[58.217s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/environment/path.dsv
+[58.329s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.bash
+[58.438s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.sh
+[58.539s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.zsh
+[58.642s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/local_setup.dsv
+[58.747s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.dsv
+[58.892s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/ament_index/resource_index/packages/custom_interfaces
+[59.075s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport.cmake
+[59.224s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport-noconfig.cmake
+[59.369s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[59.497s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[59.638s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[59.773s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[59.915s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport.cmake
+[60.047s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[60.181s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cppExport.cmake
+[60.332s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[60.477s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[60.732s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[60.904s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[61.080s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport.cmake
+[61.235s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[61.403s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport.cmake
+[61.538s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[61.690s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake-extras.cmake
+[61.819s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[61.952s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[62.083s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[62.211s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[62.346s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[62.512s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[62.680s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig.cmake
+[63.150s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig-version.cmake
+[63.705s] -- Installing: /workspaces/AI For Robotics/install/custom_interfaces/share/custom_interfaces/package.xml
+[63.988s] Invoked command in '/workspaces/AI For Robotics/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/AI For Robotics/install/client_server:/opt/ros/kilted /usr/bin/cmake --install /workspaces/AI For Robotics/build/custom_interfaces
